@@ -1,0 +1,38 @@
+{
+  "maplibre": {
+    "GeolocateControl.FindMyLocation": "내 위치 찾기",
+    "NavigationControl.ZoomIn": "확대",
+    "NavigationControl.ZoomOut": "축소",
+    "CooperativeGesturesHandler.WindowsHelpText": "지도를 확대/축소하려면 Ctrl + 스크롤을 사용하세요.",
+    "CooperativeGesturesHandler.MacHelpText": "지도를 확대/축소하려면 ⌘ + 스크롤을 사용하세요.",
+    "CooperativeGesturesHandler.MobileHelpText": "두 손가락을 사용하여 지도 이동"
+  },
+  "layerTool": {
+    "nodeMarkers": "노드 표시",
+    "directNeighbors": "직접연결 표시",
+    "remoteNeighbors": "원격연결 표시",
+    "positionPrecision": "위치 정밀도 표시",
+    "traceroutes": "경로추적 표시",
+    "waypoints": "웨이포인트 보기"
+  },
+  "mapMenu": {
+    "locateAria": "내 노드 위치",
+    "layersAria": "지도 스타일 변경"
+  },
+  "waypointDetail": {
+    "edit": "편집",
+    "description": "설명",
+    "createdBy": "편집자: ",
+    "createdDate": "생성일:",
+    "updated": "업데이트: ",
+    "expires": "만료:",
+    "distance": "거리:",
+    "bearing": "절대 방위:",
+    "lockedTo": "점유자:",
+    "latitude": "위도: ",
+    "longitude": "경도: "
+  },
+  "myNode": {
+    "tooltip": "이 기기"
+  }
+}

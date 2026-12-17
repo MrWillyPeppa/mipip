@@ -1,0 +1,34 @@
+{
+  "page": {
+    "title": "Se connecter à un appareil Meshtastic",
+    "description": "Ajouter un appareil via HTTP, Bluetooth ou série. Vos connexions sauvegardées seront sauvegardées dans votre navigateur."
+  },
+  "connectionType_ble": "BLE",
+  "connectionType_serial": "Série",
+  "connectionType_network": "Réseau",
+  "deleteConnection": "Effacer la connexion",
+  "areYouSure": "Cela va supprimer {{name}}. Vous ne pourrez pas annuler cette action.",
+  "moreActions": "Plus d'actions",
+  "noConnections": {
+    "title": "Pas encore de connexion.",
+    "description": "Créez votre première connexion. Cela connectera immédiatement l'appareil et la connexion sera sauvegardée pour plus tard."
+  },
+  "lastConnectedAt": "Dernière connexion : {{date}}",
+  "neverConnected": "Jamais connecté",
+  "toasts": {
+    "connected": "Connecté",
+    "nowConnected": "{{name}} est maintenant connecté",
+    "nowDisconnected": "{{name}} est maintenant déconnecté",
+    "disconnected": "Déconnecté",
+    "failed": "Impossible de se connecter",
+    "checkConnetion": "Vérifiez votre appareil ou ses réglages et réessayez",
+    "defaultSet": "Définir par défaut",
+    "defaultConnection": "La connexion par défaut est maintenant {{nameisconnected}}",
+    "deleted": "Effacé",
+    "deletedByName": "{{name}} a été supprimé",
+    "pickConnectionAgain": "Impossible de se connecter. Vous devrez peut-être resélectionner l'appareil/port. ",
+    "added": "Connexion ajoutée",
+    "savedByName": "{{name}} sauvegardé.",
+    "savedCantConnect": "La connexion a été sauvegardée mais impossible de se connecter."
+  }
+}

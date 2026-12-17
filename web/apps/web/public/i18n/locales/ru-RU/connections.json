@@ -1,0 +1,34 @@
+{
+  "page": {
+    "title": "Подключиться к Meshtastic устройству",
+    "description": "Добавьте подключение к устройству через HTTP, Bluetooth, или COM-порт. Подключения будут сохранены в браузере"
+  },
+  "connectionType_ble": "BLE",
+  "connectionType_serial": "COM-порт",
+  "connectionType_network": "Сеть",
+  "deleteConnection": "Удалить подключение",
+  "areYouSure": "Это приведет к удалению {{name}}. Это действие нельзя отменить",
+  "moreActions": "Ещё действия",
+  "noConnections": {
+    "title": "Пока нет подключений",
+    "description": "Создайте ваше первое соединение. Оно будет сохранено."
+  },
+  "lastConnectedAt": "Последнее подключение: {{date}}",
+  "neverConnected": "Никогда не подключался",
+  "toasts": {
+    "connected": "Подключено",
+    "nowConnected": "{{name}} подключен",
+    "nowDisconnected": "{{name}} отключен",
+    "disconnected": "Отключено",
+    "failed": "Не удалось подключиться",
+    "checkConnetion": "Проверьте ваше устройство или настройки и повторите попытку",
+    "defaultSet": "Настройки по умолчанию установлены",
+    "defaultConnection": "Соединение по умолчанию теперь {{nameisconnected}}",
+    "deleted": "Удалено",
+    "deletedByName": "{{name}} был удален",
+    "pickConnectionAgain": "Не удалось подключиться. Возможно, потребуется выбрать другой порт/устройство",
+    "added": "Подключение добавлено",
+    "savedByName": "{{name}} сохранено",
+    "savedCantConnect": "Соединение было сохранено, но не удалось подключиться"
+  }
+}

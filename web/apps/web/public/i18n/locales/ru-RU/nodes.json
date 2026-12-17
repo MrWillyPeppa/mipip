@@ -1,0 +1,59 @@
+{
+  "nodeDetail": {
+    "publicKeyEnabled": {
+      "label": "Открытый ключ доступен"
+    },
+    "noPublicKey": {
+      "label": "Нет открытого ключа"
+    },
+    "directMessage": {
+      "label": "Личное сообщение {{shortName}}"
+    },
+    "favorite": {
+      "label": "Избранное",
+      "tooltip": "Добавить или удалить эту ноду из списка избранных"
+    },
+    "notFavorite": {
+      "label": "Не в списке избранных"
+    },
+    "error": {
+      "label": "Ошибки",
+      "text": "Произошла ошибка при получении информации о ноде. Пожалуйста, повторите попытку позже."
+    },
+    "status": {
+      "heard": "Слышали",
+      "mqtt": "MQTT"
+    },
+    "elevation": {
+      "label": "Высота"
+    },
+    "channelUtil": {
+      "label": "Использование канала"
+    },
+    "airtimeUtil": {
+      "label": "Использование эфира"
+    }
+  },
+  "nodesTable": {
+    "headings": {
+      "longName": "Полное имя",
+      "connection": "Соединения",
+      "lastHeard": "Последний раз слышали",
+      "encryption": "Шифрование",
+      "model": "Модель",
+      "macAddress": "MAC-адрес"
+    },
+    "connectionStatus": {
+      "direct": "Прямой",
+      "away": "отключен",
+      "viaMqtt": ", через MQTT"
+    }
+  },
+  "actions": {
+    "added": "Добавлено",
+    "removed": "Удалено",
+    "ignoreNode": "Игнорировать ноду",
+    "unignoreNode": "Не игнорировать ноду",
+    "requestPosition": "Запросить позицию"
+  }
+}

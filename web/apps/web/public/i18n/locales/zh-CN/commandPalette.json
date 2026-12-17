@@ -1,0 +1,51 @@
+{
+  "emptyState": "未找到结果。",
+  "page": {
+    "title": "命令菜单"
+  },
+  "pinGroup": {
+    "label": "固定命令组"
+  },
+  "unpinGroup": {
+    "label": "取消固定命令组"
+  },
+  "goto": {
+    "label": "前 往",
+    "command": {
+      "messages": "消息",
+      "map": "地图",
+      "config": "配置",
+      "nodes": "节点"
+    }
+  },
+  "manage": {
+    "label": "管理",
+    "command": {
+      "switchNode": "路由节点",
+      "connectNewNode": "连接新节点"
+    }
+  },
+  "contextual": {
+    "label": "上下文",
+    "command": {
+      "qrCode": "二维码",
+      "qrGenerator": "创建",
+      "qrImport": "导入",
+      "scheduleShutdown": "计划关机",
+      "scheduleReboot": "重启设备",
+      "resetNodeDb": "重置节点数据库",
+      "dfuMode": "进入 DFU 模式",
+      "factoryResetDevice": "恢复出厂设置配置",
+      "factoryResetConfig": "恢复出厂设置配置",
+      "disconnect": "断开"
+    }
+  },
+  "debug": {
+    "label": "调试",
+    "command": {
+      "reconfigure": "重新配置",
+      "clearAllStoredMessages": "Clear All Stored Message",
+      "clearAllStores": "清除所有本地存储"
+    }
+  }
+}

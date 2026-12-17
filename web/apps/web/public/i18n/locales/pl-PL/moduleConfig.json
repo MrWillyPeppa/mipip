@@ -1,0 +1,448 @@
+{
+  "page": {
+    "tabAmbientLighting": "Oświetlenie otoczenia",
+    "tabAudio": "Dźwięk",
+    "tabCannedMessage": "Pudełko",
+    "tabDetectionSensor": "Czujnik detekcji",
+    "tabExternalNotification": "Zewn. powiadomienie",
+    "tabMqtt": "MQTT",
+    "tabNeighborInfo": "Informacje o sąsiadze",
+    "tabPaxcounter": "Paxcounter",
+    "tabRangeTest": "Test zasięgu",
+    "tabSerial": "Seryjny",
+    "tabStoreAndForward": "S&F",
+    "tabTelemetry": "Telemetria"
+  },
+  "ambientLighting": {
+    "title": "Ustawienia oświetlenia otoczenia",
+    "description": "Ustawienia modułu oświetlenia otoczenia",
+    "ledState": {
+      "label": "Stan diody LED",
+      "description": "Ustawia diodę LED włączoną lub wyłączoną"
+    },
+    "current": {
+      "label": "Natężenie",
+      "description": "Ustawia prąd dla wyjścia LED. Domyślnie jest 10"
+    },
+    "red": {
+      "label": "Czerwony",
+      "description": "Ustawia poziom czerwonej diody LED. Wartości są 0-255"
+    },
+    "green": {
+      "label": "Zielony",
+      "description": "Ustawia poziom zielonej diody LED. Wartości są 0-255"
+    },
+    "blue": {
+      "label": "Niebieski",
+      "description": "Ustawia poziom niebieskiej LED. Wartości są 0-255"
+    }
+  },
+  "audio": {
+    "title": "Ustawienia dźwięku",
+    "description": "Ustawienia modułu audio",
+    "codec2Enabled": {
+      "label": "Codec 2 włączony",
+      "description": "Włącz kodowanie audio Codec 2"
+    },
+    "pttPin": {
+      "label": "Pin PTT (Push-To-Talk)",
+      "description": "Pin GPIO dla PTT"
+    },
+    "bitrate": {
+      "label": "Szybkość transmisji bitów",
+      "description": "Bitrate używany do kodowania dźwięku"
+    },
+    "i2sWs": {
+      "label": "i2S WS",
+      "description": "Pin GPIO dla i2S WS"
+    },
+    "i2sSd": {
+      "label": "i2S SD",
+      "description": "Pin GPIO dla i2S SD"
+    },
+    "i2sDin": {
+      "label": "i2S DIN",
+      "description": "Pin GPIO dla i2S DIN"
+    },
+    "i2sSck": {
+      "label": "i2S SCK",
+      "description": "Pin GPIO dla i2S SCK"
+    }
+  },
+  "cannedMessage": {
+    "title": "Ustawienia gotowych wiadomości",
+    "description": "Ustawienia modułu Gotowa Wiadomość",
+    "moduleEnabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz Gotową Wiadomość"
+    },
+    "rotary1Enabled": {
+      "label": "Enkoder obrotowy #1 włączony",
+      "description": "Włącz enkoder obrotowy"
+    },
+    "inputbrokerPinA": {
+      "label": "Pin A enkodera",
+      "description": "Pin GPIO (1-39) Dla portu enkodera A"
+    },
+    "inputbrokerPinB": {
+      "label": "Pin B enkodera",
+      "description": "Pin GPIO (1-39) wartość dla portu kodera B"
+    },
+    "inputbrokerPinPress": {
+      "label": "Pin naciśnięcia enkodera",
+      "description": "PinuGPIO (1-39) wartość dla naciśnięcia enkodera."
+    },
+    "inputbrokerEventCw": {
+      "label": "Wydarzenie zegara",
+      "description": "Wybierz zdarzenie wejściowe."
+    },
+    "inputbrokerEventCcw": {
+      "label": "Zdarzenie przeciwne do ruchu wskazówek zegara",
+      "description": "Wybierz zdarzenie wejściowe."
+    },
+    "inputbrokerEventPress": {
+      "label": "Zdarzenie naciśnięcia",
+      "description": "Wybierz zdarzenie wejściowe"
+    },
+    "updown1Enabled": {
+      "label": "Góra/dół włączone",
+      "description": "Włącz enkoder w górę / w dół"
+    },
+    "allowInputSource": {
+      "label": "Zezwalaj na źródło wejściowe",
+      "description": "Wybierz z: '_any', 'rotEnc1', 'upDownEnc1', 'cardkb'"
+    },
+    "sendBell": {
+      "label": "Wyślij Dzwonek",
+      "description": "Wysyła znak dzwonka z każdą wiadomością"
+    }
+  },
+  "detectionSensor": {
+    "title": "Ustawienia czujnika detekcji",
+    "description": "Ustawienia modułu czujnika detekcji",
+    "enabled": {
+      "label": "Włączony",
+      "description": "Włącz lub wyłącz moduł czujnika detekcji"
+    },
+    "minimumBroadcastSecs": {
+      "label": "Minimalne sekundy transmisji",
+      "description": "Interwał w sekundach, jak często możemy wysłać wiadomość do sieci, gdy zostanie wykryta zmiana stanu"
+    },
+    "stateBroadcastSecs": {
+      "label": "Sekund nadawania stanu",
+      "description": "Częstotliwość wysyłania wiadomości do siatki z bieżącym stanem bez względu na zmiany"
+    },
+    "sendBell": {
+      "label": "Wyślij Dzwonek",
+      "description": "Wyślij dzwonek ASCII z wiadomością alarmową"
+    },
+    "name": {
+      "label": "Przyjazna nazwa",
+      "description": "Używany do formatowania wiadomości wysłanej do sieci, maksymalnie 20 znaków"
+    },
+    "monitorPin": {
+      "label": "Monitoruj kod PIN",
+      "description": "Przypnij GPIO do monitorowania zmian stanu"
+    },
+    "detectionTriggerType": {
+      "label": "Wykrywanie typu wyzwalanego",
+      "description": "Rodzaj zdarzenia wyzwalacza do użycia"
+    },
+    "usePullup": {
+      "label": "Użyj pulpitu",
+      "description": "Czy użyć INPUT_PULLUP trybu dla pinu GPIO"
+    }
+  },
+  "externalNotification": {
+    "title": "Ustawienia zewnętrznych powiadomień",
+    "description": "Konfiguracja zewnętrznego modułu powiadomień",
+    "enabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz zewnętrzne powiadomienia"
+    },
+    "outputMs": {
+      "label": "Wyjście PC",
+      "description": "Wyjściowe PC"
+    },
+    "output": {
+      "label": "Wyjście",
+      "description": "Wyjście"
+    },
+    "outputVibra": {
+      "label": "Wibracja zewnętrzna",
+      "description": "Wibracja zewnętrzna"
+    },
+    "outputBuzzer": {
+      "label": "Zewnętrzny głośnik",
+      "description": "Zewnętrzny głośnik"
+    },
+    "active": {
+      "label": "Aktywny",
+      "description": "Aktywny"
+    },
+    "alertMessage": {
+      "label": "Wiadomość alarmowa",
+      "description": "Wiadomość alarmowa"
+    },
+    "alertMessageVibra": {
+      "label": "Wibracje wiadomości alarmowych",
+      "description": "Wibracje wiadomości alarmowych"
+    },
+    "alertMessageBuzzer": {
+      "label": "Głośnik wiadomości alarmowych",
+      "description": "Głośnik wiadomości alarmowych"
+    },
+    "alertBell": {
+      "label": "Dzwonek alertu",
+      "description": "Czy alarm powinien być uruchamiany przy odbieraniu dzwonka?"
+    },
+    "alertBellVibra": {
+      "label": "Wibracja Dzwonka alarmu",
+      "description": "Wibracja Dzwonka alarmu"
+    },
+    "alertBellBuzzer": {
+      "label": "Wibracja dzwonka alarmowego",
+      "description": "Wibracja dzwonka alarmowego"
+    },
+    "usePwm": {
+      "label": "Użyj PWM",
+      "description": "Użyj PWM"
+    },
+    "nagTimeout": {
+      "label": "Nag Czas przerwy",
+      "description": "Nag Czas przerwy"
+    },
+    "useI2sAsBuzzer": {
+      "label": "Użyj pinu I2S jako Głośnik",
+      "description": "Wyznaczaj Pin I2S jako Wyjście Buzzer"
+    }
+  },
+  "mqtt": {
+    "title": "Ustawienia MQTT",
+    "description": "Ustawienia modułu MQTT",
+    "enabled": {
+      "label": "Włączony",
+      "description": "Włącz lub wyłącz MQTT"
+    },
+    "address": {
+      "label": "Adres serwera MQTT",
+      "description": "Adres serwera MQTT dla domyślnych/niestandardowych serwerów"
+    },
+    "username": {
+      "label": "Nazwa użytkownika MQTT",
+      "description": "Nazwa użytkownika MQTT używana dla domyślnych/niestandardowych serwerów"
+    },
+    "password": {
+      "label": "Hasło MQTT",
+      "description": "Hasło MQTT dla domyślnych/niestandardowych serwerów"
+    },
+    "encryptionEnabled": {
+      "label": "Szyfrowanie włączone",
+      "description": "Włącz lub wyłącz szyfrowanie MT. Uwaga: wszystkie wiadomości są wysyłane do brokera MQTT nie zaszyfrowanego, jeśli ta opcja nie jest włączona, nawet jeśli kanały wysyłkowe mają ustawione klucze szyfrowania. Obejmuje to dane dotyczące położenia."
+    },
+    "jsonEnabled": {
+      "label": "JSON włączone",
+      "description": "Czy wysłać / zużyć pakiety JSON na MQTT"
+    },
+    "tlsEnabled": {
+      "label": "TLS włączony",
+      "description": "Włącz lub wyłącz TLS"
+    },
+    "root": {
+      "label": "Główny wątek",
+      "description": "Główny wątek MQTT używany dla domyślnych/niestandardowych serwerów"
+    },
+    "proxyToClientEnabled": {
+      "label": "Proxy klienta MQTT włączone",
+      "description": "Używa połączenia sieciowego do proxy MQTT wiadomości do klienta."
+    },
+    "mapReportingEnabled": {
+      "label": "Raportowanie mapy włączone",
+      "description": "Twój węzeł będzie okresowo wysyłał niezaszyfrowany pakiet raportów map na skonfigurowany serwer MQTT, co obejmuje identyfikację, krótką i długą nazwę, przybliżona lokalizacja, model sprzętowy, role, wersja oprogramowania, region LoRa, ustawienie modemu i nazwa kanału głównego."
+    },
+    "mapReportSettings": {
+      "publishIntervalSecs": {
+        "label": "Interwał publikacji raportu mapy",
+        "description": "Interwał w sekundach na opublikowanie raportów map"
+      },
+      "positionPrecision": {
+        "label": "Przybliżona Lokalizacja",
+        "description": "Współdzielona pozycja będzie dokładna w tej odległości",
+        "options": {
+          "metric_km23": "W obrębie 23 km",
+          "metric_km12": "W obrębie 12 km",
+          "metric_km5_8": "W obrębie 5,8 km",
+          "metric_km2_9": "W obrębie 2,9 km",
+          "metric_km1_5": "W obrębie 1,5 km",
+          "metric_m700": "W obrębie 700 m",
+          "metric_m350": "W obrębie 350 m",
+          "metric_m200": "W obrębie 200 m",
+          "metric_m90": "W obrębie 90 m",
+          "metric_m50": "W granicach 50 m",
+          "imperial_mi15": "W zasięgu 15 mil",
+          "imperial_mi7_3": "W zasięgu 7,3 mil",
+          "imperial_mi3_6": "W zasięgu 3,6 mil",
+          "imperial_mi1_8": "W zasięgu 1,8 mil",
+          "imperial_mi0_9": "W zasięgu 0,9 mil",
+          "imperial_mi0_5": "W zasięgu 0,5 mili",
+          "imperial_mi0_2": "W zasięgu 0,2 mil",
+          "imperial_ft600": "W zasięgu 600 stóp",
+          "imperial_ft300": "W zasięgu 300 stóp",
+          "imperial_ft150": "W zasięgu 150 stóp"
+        }
+      }
+    }
+  },
+  "neighborInfo": {
+    "title": "Ustawienia informacji o sąsiadach",
+    "description": "Ustawienia modułu Informacji o sąsiadach",
+    "enabled": {
+      "label": "Włączony",
+      "description": "Włącz lub wyłącz moduł informacji o sąsiadach"
+    },
+    "updateInterval": {
+      "label": "Częstotliwość aktualizacji",
+      "description": "Interwał w sekundach, jak często powinniśmy próbować wysłać nasze informacje o sąsiadach do sieci"
+    }
+  },
+  "paxcounter": {
+    "title": "Ustawienia PaxCounter",
+    "description": "Ustawienia modułu licznika pax",
+    "enabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz PaxCounter"
+    },
+    "paxcounterUpdateInterval": {
+      "label": "Interwał aktualizacji (w sekundach)",
+      "description": "Jak długo czekać pomiędzy wysyłaniem pakietów pax"
+    },
+    "wifiThreshold": {
+      "label": "Próg RSSI Sieci bezprzewodowej",
+      "description": "Na jakim poziomie WiFi RSSI powinien wzrosnąć. Domyślnie -80."
+    },
+    "bleThreshold": {
+      "label": "BLE RSSI Threshold",
+      "description": "Na jakim poziomie BLE RSSI powinien wzrosnąć. Domyślnie -80."
+    }
+  },
+  "rangeTest": {
+    "title": "Ustawienia zakresu testu",
+    "description": "Ustawienia modułu testu zasięgu",
+    "enabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz test zakresu"
+    },
+    "sender": {
+      "label": "Częstotliwość wiadomości",
+      "description": "Jak długo czekać pomiędzy wysyłaniem pakietów testowych"
+    },
+    "save": {
+      "label": "Zapisz CSV w pamięci",
+      "description": "Tylko ESP32"
+    }
+  },
+  "serial": {
+    "title": "Ustawienia szeregowe",
+    "description": "Ustawienia modułu szeregowego",
+    "enabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz wyjście szeregowe"
+    },
+    "echo": {
+      "label": "Echo",
+      "description": "Wszystkie przesyłane pakiety zostaną wysłane z powrotem na Twoje urządzenie"
+    },
+    "rxd": {
+      "label": "Pin odbioru",
+      "description": "Ustaw pin GPIO na pin RXD, który wybrałeś."
+    },
+    "txd": {
+      "label": "Pin nadawania",
+      "description": "Ustaw pin GPIO na skonfigurowany pin TXD."
+    },
+    "baud": {
+      "label": "Prędkość transmisji",
+      "description": "Częstotliwość transmisji szeregowej"
+    },
+    "timeout": {
+      "label": "Limit czasu",
+      "description": "Sekundy oczekiwania przed uznaniem twojego pakietu za 'wykonane'"
+    },
+    "mode": {
+      "label": "Tryb",
+      "description": "Wybierz tryb"
+    },
+    "overrideConsoleSerialPort": {
+      "label": "Zastąp port szeregowy konsoli",
+      "description": "Jeśli masz port szeregowy podpięty do konsoli, to ustawienie zostanie nadpisane."
+    }
+  },
+  "storeForward": {
+    "title": "Ustawienia \"zebrane i przekierowane\"",
+    "description": "Ustawienia modułu zbierz i przekaż",
+    "enabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz zebrane&przekazane"
+    },
+    "heartbeat": {
+      "label": "Błysk diody włączone",
+      "description": "Włącz zebrane&przekazane (dioda)"
+    },
+    "records": {
+      "label": "Liczba rekordów",
+      "description": "Liczba rekordów do przechowywania"
+    },
+    "historyReturnMax": {
+      "label": "Maks zwrotnej historii",
+      "description": "Maksymalna liczba rekordów do zwrócenia"
+    },
+    "historyReturnWindow": {
+      "label": "Okno zwrotu historii",
+      "description": "Zwróć rekordy z tego okna czasowego (minuty)"
+    }
+  },
+  "telemetry": {
+    "title": "Ustawienia telemetrii",
+    "description": "Ustawienia modułu Telemetrii",
+    "deviceUpdateInterval": {
+      "label": "Metryka urządzenia",
+      "description": "Interwał aktualizacji metryki urządzenia (w sekundach)"
+    },
+    "environmentUpdateInterval": {
+      "label": "Częstotliwość aktualizacji metryk środowiskowych (w sekundach)",
+      "description": ""
+    },
+    "environmentMeasurementEnabled": {
+      "label": "Moduł Włączony",
+      "description": "Włącz telemetrię środowiskową"
+    },
+    "environmentScreenEnabled": {
+      "label": "Wyświetlanie na ekranie",
+      "description": "Pokaż moduł Telemetrii w OLED"
+    },
+    "environmentDisplayFahrenheit": {
+      "label": "Wyświetl Farenheita",
+      "description": "Wyświetl temperaturę w Fahrenheit"
+    },
+    "airQualityEnabled": {
+      "label": "Jakość powietrza włączona",
+      "description": "Włącz telemetrię jakości powietrza"
+    },
+    "airQualityInterval": {
+      "label": "Częstotliwość aktualizacji jakości powietrza",
+      "description": "Jak często przesyłać dane dotyczące jakości powietrza przez sieć"
+    },
+    "powerMeasurementEnabled": {
+      "label": "Pomiar mocy włączony",
+      "description": "Włącz Telemetrię Pomiaru Mocy"
+    },
+    "powerUpdateInterval": {
+      "label": "Częstotliwość aktualizacji zasilania",
+      "description": "Jak często przesyłać dane o zasilaniu przez sieć"
+    },
+    "powerScreenEnabled": {
+      "label": "Ekran zasilania włączony",
+      "description": "Włącz ekran telemetrii zasilania"
+    }
+  }
+}

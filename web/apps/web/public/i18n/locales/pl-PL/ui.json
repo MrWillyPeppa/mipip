@@ -1,0 +1,230 @@
+{
+  "navigation": {
+    "title": "Nawigacja",
+    "messages": "Wiadomości",
+    "map": "Mapa",
+    "settings": "Ustawienia",
+    "channels": "Kanały",
+    "radioConfig": "Ustawienia radia",
+    "deviceConfig": "Konfiguracja urządzenia",
+    "moduleConfig": "Ustawienia modułu",
+    "manageConnections": "Zarządzaj połączeniami",
+    "nodes": "Węzły"
+  },
+  "app": {
+    "title": "Meshtastic",
+    "logo": "Logo Meshtastic"
+  },
+  "sidebar": {
+    "collapseToggle": {
+      "button": {
+        "open": "Otwórz pasek boczny",
+        "close": "Zamknij pasek boczny"
+      }
+    },
+    "deviceInfo": {
+      "volts": "{{voltage}} V",
+      "firmware": {
+        "title": "Oprogramowanie",
+        "version": "v{{version}}",
+        "buildDate": "Data kompilacji: {{date}}"
+      }
+    }
+  },
+  "batteryStatus": {
+    "charging": "{{level}}% ładowanie",
+    "pluggedIn": "Podłączony",
+    "title": "Bateria"
+  },
+  "search": {
+    "nodes": "Szukaj węzłów...",
+    "channels": "Wyszukaj kanały...",
+    "commandPalette": "Wyszukaj polecenia..."
+  },
+  "toast": {
+    "positionRequestSent": {
+      "title": "Wysłano żądanie lokalizacji."
+    },
+    "requestingPosition": {
+      "title": "Żądanie pozycji, proszę czekać..."
+    },
+    "sendingTraceroute": {
+      "title": "Wysyłanie Traceroute, proszę czekać..."
+    },
+    "tracerouteSent": {
+      "title": "Traceroute wysłany."
+    },
+    "savedChannel": {
+      "title": "Zapisano kanał: {{channelName}}"
+    },
+    "messages": {
+      "pkiEncryption": {
+        "title": "Czat używa szyfrowania PKI."
+      },
+      "pskEncryption": {
+        "title": "Czat używa szyfrowania PSK."
+      }
+    },
+    "configSaveError": {
+      "title": "Błąd podczas zapisywania konfiguracji",
+      "description": "Wystąpił błąd podczas zapisywania tej konfiguracji."
+    },
+    "validationError": {
+      "title": "Występują błędy w konfiguracji",
+      "description": "Proszę poprawić błędy konfiguracji przed zapisaniem."
+    },
+    "saveSuccess": {
+      "title": "Zapisywanie konfiguracji",
+      "description": "Zmiana konfiguracji {{case}} została zapisana."
+    },
+    "saveAllSuccess": {
+      "title": "Zapisano",
+      "description": "Wszystkie zmiany w konfiguracji zostały zapisane."
+    },
+    "favoriteNode": {
+      "title": "{{action}} {{nodeName}} {{direction}} ulubione.",
+      "action": {
+        "added": "Dodano",
+        "removed": "Usunięto",
+        "to": "do",
+        "from": "z"
+      }
+    },
+    "ignoreNode": {
+      "title": "Lista ignorowanych {{action}} {{nodeName}} {{direction}}",
+      "action": {
+        "added": "Dodano",
+        "removed": "Usunięto",
+        "to": "do",
+        "from": "z"
+      }
+    }
+  },
+  "notifications": {
+    "copied": {
+      "label": "Skopiowano!"
+    },
+    "copyToClipboard": {
+      "label": "Kopiuj do schowka"
+    },
+    "hidePassword": {
+      "label": "Ukryj hasło"
+    },
+    "showPassword": {
+      "label": "Pokaż hasło"
+    },
+    "deliveryStatus": {
+      "delivered": "Dostarczono",
+      "failed": "Dostarczenie nie powiodło się",
+      "waiting": "Czekam. . .",
+      "unknown": "Nieznany"
+    }
+  },
+  "general": {
+    "label": "Ogólne"
+  },
+  "hardware": {
+    "label": "Sprzęt"
+  },
+  "metrics": {
+    "label": "Metryka"
+  },
+  "role": {
+    "label": "Rola"
+  },
+  "filter": {
+    "label": "Filtr"
+  },
+  "advanced": {
+    "label": "Zaawansowane"
+  },
+  "clearInput": {
+    "label": "Wyczyść wprowadzone dane"
+  },
+  "resetFilters": {
+    "label": "Zresetuj filtry"
+  },
+  "nodeName": {
+    "label": "Nazwa/numer węzła",
+    "placeholder": "Meshtastic 1234"
+  },
+  "airtimeUtilization": {
+    "label": "Wykorzystanie eteru (%)",
+    "short": "Użycie czasu ant. (%)"
+  },
+  "batteryLevel": {
+    "label": "Poziom naładowania baterii (%)",
+    "labelText": "Poziom baterii (%): {{value}}"
+  },
+  "batteryVoltage": {
+    "label": "Napięcie baterii (V)",
+    "title": "Napięcie"
+  },
+  "channelUtilization": {
+    "label": "Wykorzystanie kanału (%)",
+    "short": "Użycie kanału. (%)"
+  },
+  "hops": {
+    "direct": "Bezpośrednio",
+    "label": "Liczba przeskoków",
+    "text": "Liczba przeskoków: {{value}}"
+  },
+  "lastHeard": {
+    "label": "Aktywność",
+    "labelText": "Ostatnio widziany: {{value}}",
+    "nowLabel": "Teraz"
+  },
+  "snr": {
+    "label": "SNR (dB)"
+  },
+  "favorites": {
+    "label": "Ulubione"
+  },
+  "hide": {
+    "label": "Ukryj"
+  },
+  "showOnly": {
+    "label": "Pokaż tylko"
+  },
+  "viaMqtt": {
+    "label": "Połączony przez MQTT"
+  },
+  "hopsUnknown": {
+    "label": "Nieznana liczba przeskoków"
+  },
+  "showUnheard": {
+    "label": "Nieznany status ostatniej widoczności"
+  },
+  "language": {
+    "label": "Język",
+    "changeLanguage": "Zmień język"
+  },
+  "theme": {
+    "dark": "Ciemny",
+    "light": "Jasny",
+    "system": "Automatyczny",
+    "changeTheme": "Zmień schemat kolorów"
+  },
+  "errorPage": {
+    "title": "To trochę żenujące...",
+    "description1": "Bardzo nam przykro, ale wystąpił błąd w kliencie web'owym, który spowodował jego awarię. <br /> To nie powinno się wydarzyć i ciężko pracujemy, aby to naprawić.",
+    "description2": "Najlepszą drogą do naprawy tego typu problemów jest zgłoszenie ich do nas.",
+    "reportInstructions": "W swoim raporcie proszę podać następujące informacje:",
+    "reportSteps": {
+      "step1": "Co robiłeś/aś gdy wystąpił błąd",
+      "step2": "Czego się spodziewałeś",
+      "step3": "Co faktycznie się stało",
+      "step4": "Wszelkie inne istotne informacje"
+    },
+    "reportLink": "Możesz zgłosić problem do naszego <0>GitHub</0>",
+    "connectionsLink": "Wróć do <0>połączeń</0>",
+    "detailsSummary": "Szczegóły błędu",
+    "errorMessageLabel": "Komunikat błędu:",
+    "stackTraceLabel": "Zrzut stosu:",
+    "fallbackError": "{{error}}"
+  },
+  "footer": {
+    "text": "Wspierane przez <0>◆ Vercel</0> | Meshtastic®️ jest zarejestrowanym znakiem towarowym Meshtastic LLC. | <1>Informacje prawne</1>",
+    "commitSha": "Zatwierdź SHA: {{sha}}"
+  }
+}

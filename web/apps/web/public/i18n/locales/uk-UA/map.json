@@ -1,0 +1,38 @@
+{
+  "maplibre": {
+    "GeolocateControl.FindMyLocation": "Визначити моє місце розтушування",
+    "NavigationControl.ZoomIn": "Приблизити",
+    "NavigationControl.ZoomOut": "Віддалити",
+    "CooperativeGesturesHandler.WindowsHelpText": "Use Ctrl + scroll to zoom the map",
+    "CooperativeGesturesHandler.MacHelpText": "Use ⌘ + scroll to zoom the map",
+    "CooperativeGesturesHandler.MobileHelpText": "Use two fingers to move the map"
+  },
+  "layerTool": {
+    "nodeMarkers": "Show nodes",
+    "directNeighbors": "Show direct connections",
+    "remoteNeighbors": "Show remote connections",
+    "positionPrecision": "Show position precision",
+    "traceroutes": "Show traceroutes",
+    "waypoints": "Show waypoints"
+  },
+  "mapMenu": {
+    "locateAria": "Locate my node",
+    "layersAria": "Змінити стиль мапи"
+  },
+  "waypointDetail": {
+    "edit": "Редагувати",
+    "description": "Опис:",
+    "createdBy": "Відредаговано:",
+    "createdDate": "Створено:",
+    "updated": "Оновлено:",
+    "expires": "Діє до:",
+    "distance": "Відстань:",
+    "bearing": "Absolute bearing:",
+    "lockedTo": "Заблоковано:",
+    "latitude": "Широта:",
+    "longitude": "Довгота:"
+  },
+  "myNode": {
+    "tooltip": "Цей пристрій"
+  }
+}

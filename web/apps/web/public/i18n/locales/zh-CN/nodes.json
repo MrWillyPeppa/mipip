@@ -1,0 +1,59 @@
+{
+  "nodeDetail": {
+    "publicKeyEnabled": {
+      "label": "公钥已更改"
+    },
+    "noPublicKey": {
+      "label": "没有公钥"
+    },
+    "directMessage": {
+      "label": "私信{{shortName}}"
+    },
+    "favorite": {
+      "label": "收藏",
+      "tooltip": "从您的收藏夹中添加或删除节点"
+    },
+    "notFavorite": {
+      "label": "不再收藏夹"
+    },
+    "error": {
+      "label": "错误",
+      "text": "获取节点详细信息时发生错误。请稍后再试。"
+    },
+    "status": {
+      "heard": "收到",
+      "mqtt": "MQTT"
+    },
+    "elevation": {
+      "label": "高度"
+    },
+    "channelUtil": {
+      "label": "频道Util"
+    },
+    "airtimeUtil": {
+      "label": "Airtime Util"
+    }
+  },
+  "nodesTable": {
+    "headings": {
+      "longName": "长名称",
+      "connection": "连接",
+      "lastHeard": "最后收到",
+      "encryption": "加密",
+      "model": "模型",
+      "macAddress": "MAC地址"
+    },
+    "connectionStatus": {
+      "direct": "直频",
+      "away": "离开",
+      "viaMqtt": ", 通过 MQTT"
+    }
+  },
+  "actions": {
+    "added": "已添加",
+    "removed": "移除",
+    "ignoreNode": "忽略节点",
+    "unignoreNode": "取消忽略节点",
+    "requestPosition": "请求位置"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@meshtastic/protobufs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Workspace package for Meshtastic protobuf stubs (local dev only). Published to npm as @meshtastic/protobufs from meshtastic/protobufs.",
+  "license": "GPL-3.0-only",
+  "files": [
+    "./packages/ts/dist/"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "./packages/ts/mod.ts",
+  "exports": {
+    ".": "./packages/ts/mod.ts"
+  },
+  "scripts": {
+    "gen": "buf generate",
+    "clean": "rimraf packages/ts/dist",
+    "build": "pnpm run clean && pnpm run gen"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.17.0"
+  },
+  "devDependencies": {
+    "@bufbuild/protoc-gen-es": "^2.17.0",
+    "rimraf": "^6.1.4"
+  }
+}

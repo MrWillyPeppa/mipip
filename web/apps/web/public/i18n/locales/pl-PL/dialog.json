@@ -1,0 +1,238 @@
+{
+  "deleteMessages": {
+    "description": "Ta akcja usunie całą historię wiadomości. Tej operacji nie można cofnąć. Czy na pewno chcesz kontynuować?",
+    "title": "Wyczyść wszystkie wiadomości"
+  },
+  "import": {
+    "description": "Importuj zestaw kanałów z Meshtastic URL. <br />Prawidłowe adresy URL zaczynają się od \"<italic>https://meshtastic.org/e/...</italic>\"",
+    "error": {
+      "invalidUrl": "Nieprawidłowy URL Meshtastic"
+    },
+    "channelPrefix": "Kanał ",
+    "primary": "Podstawowy ",
+    "doNotImport": "Nie importuj",
+    "channelName": "Nazwa",
+    "channelSlot": "Gniazdo",
+    "channelSetUrl": "Adres URL kanału/kod QR",
+    "useLoraConfig": "Importuj konfigurację LoRa",
+    "presetDescription": "Aktualna konfiguracja LoRa zostanie zastąpiona.",
+    "title": "Importuj zestaw kanałów"
+  },
+  "locationResponse": {
+    "title": "Lokalizacja: {{identifier}}",
+    "altitude": "Wysokość: ",
+    "coordinates": "Współrzędne: ",
+    "noCoordinates": "Brak współrzędnych"
+  },
+  "pkiRegenerateDialog": {
+    "title": "Ponownie wygenerować klucz współdzielony?",
+    "description": "Czy na pewno chcesz ponownie wygenerować klucz współdzielony?",
+    "regenerate": "Wygeneruj ponownie"
+  },
+  "addConnection": {
+    "title": "Dodaj połączenie",
+    "description": "Wybierz typ połączenia i wpisz szczegóły",
+    "validation": {
+      "requiresWebBluetooth": "Ten typ połączenia wymaga <0>Web Bluetooth</0>. Użyj obsługiwanej przeglądarki, takiej jak Chrome lub Edge.",
+      "requiresWebSerial": "Ten typ połączenia wymaga <0>Web Serial</0>. Użyj obsługiwanej przeglądarki, takiej jak Chrome lub Edge.",
+      "requiresSecureContext": "Ta aplikacja wymaga <0>bezpiecznego kontekstu</0>. Połącz się używając HTTPS lub localhost.",
+      "additionallyRequiresSecureContext": "Dodatkowo, wymaga to <0>bezpiecznego kontekstu</0>. Połącz się używając HTTPS lub localhost."
+    },
+    "bluetoothConnection": {
+      "namePlaceholder": "Mój węzeł Bluetooth",
+      "supported": {
+        "title": "Web Bluetooth jest obsługiwany"
+      },
+      "notSupported": {
+        "title": "Bluetooth sieci Web nie jest obsługiwany",
+        "description": "Twoja przeglądarka lub urządzenie nie obsługuje Bluetooth Web"
+      },
+      "short": "BT: {{deviceName}}",
+      "long": "Urządzenie Bluetooth",
+      "device": "Urządzenie",
+      "selectDevice": "Wybierz urządzenie",
+      "selected": "Wybrano urządzenie Bluetooth",
+      "notSelected": "Nie wybrano urządzenia",
+      "helperText": "Używa usługi Meshtastic Bluetooth do wykrycia."
+    },
+    "serialConnection": {
+      "namePlaceholder": "Mój węzeł szeregowy",
+      "helperText": "Wybranie portu daje uprawnienia, aby aplikacja mogła ją otworzyć.",
+      "supported": {
+        "title": "Obsługiwane seryjnie sieci Web"
+      },
+      "notSupported": {
+        "title": "Serwis sieci Web nie jest obsługiwany",
+        "description": "Twoja przeglądarka lub urządzenie nie obsługuje sieci Web Serial"
+      },
+      "portSelected": {
+        "title": "Wybrano port szeregowy",
+        "description": "Przyznane uprawnienia portu."
+      },
+      "port": "Port",
+      "selectPort": "Wybierz porty",
+      "deviceName": "USB {{vendorId}}:{{productId}}",
+      "notSelected": "Nie wybrano portu"
+    },
+    "httpConnection": {
+      "namePlaceholder": "Mój węzeł HTTP",
+      "inputPlaceholder": "192.168.1.10 lub meshtast.local",
+      "heading": "Adres URL lub IP",
+      "useHttps": "Używaj HTTPS",
+      "invalidUrl": {
+        "title": "Nieprawidłowy URL",
+        "description": "Wprowadź poprawny adres URL HTTP lub HTTPS."
+      },
+      "connectionTest": {
+        "description": "Przetestuj połączenie przed zapisaniem w celu sprawdzenia, czy urządzenie jest osiągalne.",
+        "button": {
+          "loading": "Testowanie...",
+          "label": "Testuj połączenie"
+        },
+        "reachable": "Dostępny",
+        "notReachable": "Nieosiągalny",
+        "success": {
+          "title": "Test połączenia zakończony powodzeniem",
+          "description": "Urządzenie wydaje się być osiągalne."
+        },
+        "failure": {
+          "title": "Nieudany test połączenia",
+          "description": "Nie można połączyć się z urządzeniem. Sprawdź adres URL i spróbuj ponownie."
+        }
+      }
+    }
+  },
+  "nodeDetails": {
+    "message": "Wiadomość",
+    "requestPosition": "Poproś o pozycję",
+    "traceRoute": "Śledzenie trasy",
+    "airTxUtilization": "Wykorzystanie eteru",
+    "allRawMetrics": "Wszystkie surowe metryki:",
+    "batteryLevel": "Poziom naładowania baterii",
+    "channelUtilization": "Wykorzystanie kanału",
+    "details": "Szczegóły:",
+    "deviceMetrics": "Metryka urządzenia:",
+    "hardware": "Sprzęt: ",
+    "lastHeard": "Ostatnio widziany: ",
+    "nodeHexPrefix": "Hex węzła: ",
+    "nodeNumber": "Numer węzła: ",
+    "position": "Lokalizacja:",
+    "role": "Rola: ",
+    "uptime": "Czas działania: ",
+    "voltage": "Napięcie",
+    "title": "Szczegóły węzła dla {{identifier}}",
+    "ignoreNode": "Ignoruj węzeł",
+    "removeNode": "Usuń węzeł",
+    "unignoreNode": "Usuń węzeł z listy ignorowanych",
+    "security": "Bezpieczeństwo:",
+    "publicKey": "Klucz publiczny: ",
+    "messageable": "Odbiera wiadomości",
+    "KeyManuallyVerifiedTrue": "Klucz publiczny został zweryfikowany ręcznie",
+    "KeyManuallyVerifiedFalse": "Klucz publiczny nie został zweryfikowany ręcznie"
+  },
+  "pkiBackup": {
+    "loseKeysWarning": "Jeśli zgubisz klucze, musisz zresetować swoje urządzenie.",
+    "secureBackup": "Ważne jest stworzenie kopii zapasowej kluczy publicznych i prywatnych oraz bezpieczne ich przechowywanie!",
+    "footer": "=== KONIEC KLUCZY ===",
+    "header": "=== KLUCZE Meshtastic DLA {{longName}} ({{shortName}}) ==",
+    "privateKey": "Klucz prywatny:",
+    "publicKey": "Klucz publiczny:",
+    "fileName": "meshtastic_keys_{{longName}}_{{shortName}}.txt",
+    "title": "Klucze zapasowe"
+  },
+  "pkiBackupReminder": {
+    "description": "Zalecamy regularne tworzenie kopii zapasowych Twoich kluczowych danych. Czy chcesz utworzyć kopię zapasową teraz?",
+    "title": "Przypomnienie o kopii zapasowej",
+    "remindLaterPrefix": "Przypomnij mi za",
+    "remindNever": "Nigdy mi nie przypominaj",
+    "backupNow": "Wykonaj kopię zapasową teraz"
+  },
+  "pkiRegenerate": {
+    "description": "Czy na pewno chcesz ponownie wygenerować parę kluczy?",
+    "title": "Wygeneruj parę kluczy"
+  },
+  "qr": {
+    "addChannels": "Dodaj kanały",
+    "replaceChannels": "Zastąp kanały",
+    "description": "Bieżąca konfiguracja LoRa również będzie udostępniona.",
+    "sharableUrl": "Udostępniony URL",
+    "title": "Generuj Kod QR"
+  },
+  "reboot": {
+    "title": "Uruchom ponownie",
+    "description": "Uruchom ponownie teraz lub zaplanuj ponowne uruchomienie podłączonego węzła. Opcjonalnie można uruchomić ponownie w trybie OTA (Over-the-Air).",
+    "ota": "Uruchom ponownie do trybu OTA",
+    "enterDelay": "Wprowadź opóźnienie",
+    "scheduled": "Ponowne uruchomienie zostało zaplanowane",
+    "schedule": "Zaplanuj ponowne uruchomienie",
+    "now": "Uruchom ponownie teraz",
+    "cancel": "Anuluj zaplanowany restart"
+  },
+  "refreshKeys": {
+    "description": {
+      "acceptNewKeys": "To usunie węzeł z urządzenia i zażąda nowych kluczy.",
+      "keyMismatchReasonSuffix": ". Dzieje się tak ze względu na aktualny klucz publiczny węzła zdalnego nie pasuje do wcześniej zapisanego klucza dla tego węzła.",
+      "unableToSendDmPrefix": "Twój węzeł nie może wysłać bezpośredniej wiadomości do węzła: "
+    },
+    "acceptNewKeys": "Zaakceptuj nowe klucze",
+    "title": "Niezgodność kluczy - {{identifier}}"
+  },
+  "removeNode": {
+    "description": "Czy na pewno chcesz usunąć ten węzeł?",
+    "title": "Usunąć węzeł?"
+  },
+  "shutdown": {
+    "title": "Zaplanuj wyłączenie",
+    "description": "Wyłącz połączony węzeł po x minutach."
+  },
+  "traceRoute": {
+    "routeToDestination": "Trasa do miejsca docelowego:",
+    "routeBack": "Trasa z powrotem:"
+  },
+  "tracerouteResponse": {
+    "title": "Traceroute: {{identifier}}"
+  },
+  "unsafeRoles": {
+    "confirmUnderstanding": "Tak, wiem, co robię",
+    "conjunction": " i wpis na blogu o ",
+    "postamble": " i rozumiem konsekwencje zmiany roli.",
+    "preamble": "Przeczytałem",
+    "choosingRightDeviceRole": "Wybór właściwej roli urządzenia",
+    "deviceRoleDocumentation": "Dokumentacja roli urządzenia",
+    "title": "Jesteś pewny?"
+  },
+  "managedMode": {
+    "confirmUnderstanding": "Tak, wiem, co robię",
+    "title": "Jesteś pewny?",
+    "description": "Włączenie Managed Mode blokuje aplikacje klienckie (w tym klient web) z zapisywania konfiguracji do radia. Po włączeniu konfiguracje radiowe mogą tylko być zmieniane za pomocą komunikatów zdalnego administratora. To ustawienie nie jest wymagane do zdalnego administrowania węzłami."
+  },
+  "clientNotification": {
+    "title": "Zewnętrzne Powiadomienie",
+    "TraceRoute can only be sent once every 30 seconds": "TraceRoute można wysyłać tylko raz na 30 sekund",
+    "Compromised keys were detected and regenerated.": "Wykryto i regenerowano skomplikowane klucze."
+  },
+  "resetNodeDb": {
+    "title": "Wyczyść bazę węzłów",
+    "description": "Spowoduje to wyczyszczenie wszystkich węzłów z bazy danych węzłów podłączonego urządzenia i wyczyści całą historię wiadomości w kliencie. Tej operacji nie można cofnąć. Czy na pewno chcesz kontynuować?",
+    "confirm": "Wyczyść bazę węzłów",
+    "failedTitle": "Wystąpił błąd podczas resetowania węzła DB. Spróbuj ponownie."
+  },
+  "clearAllStores": {
+    "title": "Wyczyść całą pamięć lokalną",
+    "description": "Spowoduje to wyczyszczenie wszystkich lokalnie przechowywanych danych, w tym historii wiadomości i baz danych węzłów dla wszystkich wcześniej podłączonych urządzeń. To będzie wymagało ponownego połączenia się z węzłem po jego zakończeniu i nie będzie można cofnąć. Czy na pewno chcesz kontynuować?",
+    "confirm": "Wyczyść wszystkie dane lokalne",
+    "failedTitle": "Wystąpił błąd podczas czyszczenia pamięci lokalnej. Spróbuj ponownie."
+  },
+  "factoryResetDevice": {
+    "title": "Zresetuj urządzenie do ustawień fabrycznych",
+    "description": "Spowoduje to zresetowanie podłączonego urządzenia, usuwanie wszystkich konfiguracji i danych z urządzenia, jak również wszystkich węzłów i wiadomości zapisanych w kliencie. Tej operacji nie można cofnąć. Czy na pewno chcesz kontynuować?",
+    "confirm": "Zresetuj urządzenie do ustawień fabrycznych",
+    "failedTitle": "Wystąpił błąd podczas resetowania do ustawień fabrycznych. Spróbuj ponownie."
+  },
+  "factoryResetConfig": {
+    "title": "Zresetuj ustawienia do ustawień fabrycznych",
+    "description": "Spowoduje to zresetowanie konfiguracji podłączonego urządzenia, usuwając wszystkie konfiguracje urządzenia. Tej operacji nie można cofnąć. Czy na pewno chcesz kontynuować?",
+    "confirm": "Zresetuj ustawienia do ustawień fabrycznych",
+    "failedTitle": "Wystąpił błąd podczas resetowania do ustawień fabrycznych. Spróbuj ponownie."
+  }
+}

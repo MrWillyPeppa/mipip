@@ -1,0 +1,458 @@
+{
+  "page": {
+    "title": "设置",
+    "tabUser": "用户",
+    "tabChannels": "频道",
+    "tabBluetooth": "蓝牙",
+    "tabDevice": "设备",
+    "tabDisplay": "显示",
+    "tabLora": "LoRa",
+    "tabNetwork": "网络",
+    "tabPosition": "定位",
+    "tabPower": "电源",
+    "tabSecurity": "安全"
+  },
+  "sidebar": {
+    "label": "配置"
+  },
+  "device": {
+    "title": "设备设置",
+    "description": "配置设备信息",
+    "buttonPin": {
+      "description": "按钮接口设置",
+      "label": "按钮接口"
+    },
+    "buzzerPin": {
+      "description": "蜂鸣器接口设置",
+      "label": "蜂鸣器接口"
+    },
+    "disableTripleClick": {
+      "description": "禁用按钮三连击",
+      "label": "禁用按钮三连击"
+    },
+    "doubleTapAsButtonPress": {
+      "description": "双击按键按钮",
+      "label": "双击按键按钮"
+    },
+    "ledHeartbeatDisabled": {
+      "description": "禁用LED指示灯闪烁",
+      "label": "禁用LED呼吸闪烁"
+    },
+    "nodeInfoBroadcastInterval": {
+      "description": "广播节点信息得频率",
+      "label": "节点信息广播间隔"
+    },
+    "posixTimezone": {
+      "description": "设备的POSIX时区",
+      "label": "POSIX 时区"
+    },
+    "rebroadcastMode": {
+      "description": "如何处理转播",
+      "label": "转播模式"
+    },
+    "role": {
+      "description": "设备在MESH网络中的角色",
+      "label": "角色"
+    }
+  },
+  "bluetooth": {
+    "title": "蓝牙设置",
+    "description": "蓝牙模块设置",
+    "note": "注意：某些设备 (ESP32) 不能同时使用蓝牙和 WiFi。",
+    "enabled": {
+      "description": "启用或禁用蓝牙",
+      "label": "启用"
+    },
+    "pairingMode": {
+      "description": "蓝牙配对模式选择",
+      "label": "配对模式"
+    },
+    "pin": {
+      "description": "设置蓝牙配对时使用的PIN",
+      "label": "PIN"
+    }
+  },
+  "display": {
+    "description": "配置设备的显示信息",
+    "title": "显示设置",
+    "headingBold": {
+      "description": "加粗标题文本",
+      "label": "加粗标题"
+    },
+    "carouselDelay": {
+      "description": "屏幕显示的轮播速度",
+      "label": "屏幕轮播"
+    },
+    "compassNorthTop": {
+      "description": "设置指南针朝北",
+      "label": "指南针朝北"
+    },
+    "displayMode": {
+      "description": "设置屏幕布局",
+      "label": "显示模式"
+    },
+    "displayUnits": {
+      "description": "显示公制单位或英制单位",
+      "label": "显示单位"
+    },
+    "flipScreen": {
+      "description": "翻转显示180度",
+      "label": "翻转屏幕"
+    },
+    "gpsDisplayUnits": {
+      "description": "坐标显示格式",
+      "label": "显示单位"
+    },
+    "oledType": {
+      "description": "连接设备的 OLED 屏幕类型",
+      "label": "OLED 类型"
+    },
+    "screenTimeout": {
+      "description": "多久时间后自动关闭显示屏幕",
+      "label": "屏幕超时时间"
+    },
+    "twelveHourClock": {
+      "description": "使用 12 小时制格式",
+      "label": "12 小时制时钟"
+    },
+    "wakeOnTapOrMotion": {
+      "description": "点击或移动时唤醒屏幕",
+      "label": "点击或移动时唤醒屏幕"
+    }
+  },
+  "lora": {
+    "title": "Mesh 设置",
+    "description": "LoRa mesh设置",
+    "bandwidth": {
+      "description": "频道带宽为 MHz",
+      "label": "带宽"
+    },
+    "boostedRxGain": {
+      "description": "增强接受增益",
+      "label": "增强接受增益"
+    },
+    "codingRate": {
+      "description": "编码率的分母值",
+      "label": "编码率"
+    },
+    "frequencyOffset": {
+      "description": "用于修正晶振校准误差的频值",
+      "label": "频率偏移(MHz"
+    },
+    "frequencySlot": {
+      "description": "LoRa频道编号",
+      "label": "频率时隙"
+    },
+    "hopLimit": {
+      "description": "最大节点跳跃数",
+      "label": "跳跃数限制"
+    },
+    "ignoreMqtt": {
+      "description": "不在本地mesh网络内转发MQTT信息",
+      "label": "忽略 MQTT"
+    },
+    "modemPreset": {
+      "description": "设置要使用的调制解调器预设模式",
+      "label": "调制解调器预设"
+    },
+    "okToMqtt": {
+      "description": "设置为 true 时，此配置表示用户允许将数据包上传到 MQTT。设置为 false 时，则节点不会将数据包转发到 MQTT。",
+      "label": "使用MQTT"
+    },
+    "overrideDutyCycle": {
+      "description": "覆盖占空比",
+      "label": "覆盖占空比"
+    },
+    "overrideFrequency": {
+      "description": "覆盖无线电频率",
+      "label": "覆盖无线电频率"
+    },
+    "region": {
+      "description": "为您的节点设置区域",
+      "label": "区域"
+    },
+    "spreadingFactor": {
+      "description": "表示每个符号对应的 Chirp 个数",
+      "label": "扩散因子"
+    },
+    "transmitEnabled": {
+      "description": "启用/禁用 LoRa 无线电传输(TX)",
+      "label": "启用传输"
+    },
+    "transmitPower": {
+      "description": "最大发射功率",
+      "label": "发送强度"
+    },
+    "usePreset": {
+      "description": "启用调制解调器预设方案",
+      "label": "使用预设"
+    },
+    "meshSettings": {
+      "description": "LoRa mesh设置",
+      "label": "Mesh 设置"
+    },
+    "waveformSettings": {
+      "description": "LoRa波形设置",
+      "label": "波形设置"
+    },
+    "radioSettings": {
+      "label": "无线电设置",
+      "description": "Lora无线电设置"
+    }
+  },
+  "network": {
+    "title": "WIFI配置",
+    "description": "WIFI设备配置",
+    "note": "注意：某些设备 (ESP32) 不能同时使用蓝牙和 WiFi。",
+    "addressMode": {
+      "description": "IP地址分配模式",
+      "label": "IP地址模式"
+    },
+    "dns": {
+      "description": "DNS服务器",
+      "label": "DNS"
+    },
+    "ethernetEnabled": {
+      "description": "启用或禁用以太网端口",
+      "label": "启用"
+    },
+    "gateway": {
+      "description": "默认网关",
+      "label": "网关"
+    },
+    "ip": {
+      "description": "IP 地址",
+      "label": "IP"
+    },
+    "psk": {
+      "description": "网络密码",
+      "label": "共享密钥/PSK"
+    },
+    "ssid": {
+      "description": "网络名称",
+      "label": "SSID"
+    },
+    "subnet": {
+      "description": "子网掩码",
+      "label": "子网"
+    },
+    "wifiEnabled": {
+      "description": "启用或禁用 WiFi 广播",
+      "label": "启用"
+    },
+    "meshViaUdp": {
+      "label": "mesh UDP广播"
+    },
+    "ntpServer": {
+      "label": "NTP 服务器地址"
+    },
+    "rsyslogServer": {
+      "label": "Rsyslog 服务器"
+    },
+    "ethernetConfigSettings": {
+      "description": "导出配置",
+      "label": "以太网配置"
+    },
+    "ipConfigSettings": {
+      "description": "IP配置",
+      "label": "IP 配置"
+    },
+    "ntpConfigSettings": {
+      "description": "NTP 配置",
+      "label": "NTP配置"
+    },
+    "rsyslogConfigSettings": {
+      "description": "Rsyslog 配置",
+      "label": "Rsyslog 配置"
+    },
+    "udpConfigSettings": {
+      "description": "MESH网络的UDP广播",
+      "label": "UDP 设置"
+    }
+  },
+  "position": {
+    "title": "位置设置",
+    "description": "模块的定位设置",
+    "broadcastInterval": {
+      "description": "在mesh网络中发送位置的时间间隔",
+      "label": "广播间隔"
+    },
+    "enablePin": {
+      "description": "GPS模块引脚设置",
+      "label": "启用 Pin"
+    },
+    "fixedPosition": {
+      "description": "不要报告GPS位置，但是手动指定一个位置",
+      "label": "固定位置"
+    },
+    "gpsMode": {
+      "description": "配置设备GPS是否启用、禁用或不存在",
+      "label": "GPS模式"
+    },
+    "gpsUpdateInterval": {
+      "description": "多久获取一次GPS定位",
+      "label": "GPS更新间隔"
+    },
+    "positionFlags": {
+      "description": "选择发送位置信息的包含的内容，选择的项越多，发送的数据包越大，会导致发送的时间延长和更高的丢包风险.",
+      "label": "位置信息数据包"
+    },
+    "receivePin": {
+      "description": "指定外置GPS数据接收引脚 RX",
+      "label": "外置GPS的RX引脚"
+    },
+    "smartPositionEnabled": {
+      "description": "仅当位置发生变化时发送新的位置信息",
+      "label": "启用智能位置发送"
+    },
+    "smartPositionMinDistance": {
+      "description": "发送位置更新前改变的最小距离（米）",
+      "label": "智能位置最小距离"
+    },
+    "smartPositionMinInterval": {
+      "description": "发送位置更新前的最小间隔时间(以秒计)",
+      "label": "智能位置最小距离"
+    },
+    "transmitPin": {
+      "description": "指定外置GPS数据接收引脚 TX",
+      "label": "发送引脚"
+    },
+    "intervalsSettings": {
+      "description": "多久时间发送一次位置更新",
+      "label": "间隔时间"
+    },
+    "flags": {
+      "placeholder": "选择位置标识...",
+      "altitude": "海拔高度",
+      "altitudeGeoidalSeparation": "大地水准面差距高度",
+      "altitudeMsl": "海平面水准面差距高度",
+      "dop": "默认使用精度 (DOP) PDOP",
+      "hdopVdop": "如果设置了 DOP，则使用 HDOP / VDOP 值而不是 PDOP",
+      "numSatellites": "卫星数",
+      "sequenceNumber": "序列编号",
+      "timestamp": "时间戳",
+      "unset": "未设置",
+      "vehicleHeading": "运动方向",
+      "vehicleSpeed": "运动速度"
+    }
+  },
+  "power": {
+    "adcMultiplierOverride": {
+      "description": "用于调整电池电压读数",
+      "label": "ADC 倍数修改"
+    },
+    "ina219Address": {
+      "description": "INA219 电池监测器的地址",
+      "label": "INA219 地址"
+    },
+    "lightSleepDuration": {
+      "description": "设备将处于轻度睡眠状态多长时间",
+      "label": "轻度睡眠时间"
+    },
+    "minimumWakeTime": {
+      "description": "设备在接收到数据包后保持唤醒状态的最短时间",
+      "label": "最小唤醒时间"
+    },
+    "noConnectionBluetoothDisabled": {
+      "description": "如果设备在此时间后仍未使用蓝牙连接，BLE 蓝牙模块将被关闭。",
+      "label": "关闭无连接蓝牙"
+    },
+    "powerSavingEnabled": {
+      "description": "如果使用低电流电源（例如太阳能），请选择此选项，以尽可能降低功耗。",
+      "label": "启用节能模式"
+    },
+    "shutdownOnBatteryDelay": {
+      "description": "电池供电时，节点在达到此时间后自动关闭；0 表示无限期关闭",
+      "label": "电池延迟关闭(秒"
+    },
+    "superDeepSleepDuration": {
+      "description": "设备将处于轻度睡眠状态多长时间",
+      "label": "深度睡眠时间"
+    },
+    "powerConfigSettings": {
+      "description": "电源模块设置",
+      "label": "电源配置"
+    },
+    "sleepSettings": {
+      "description": "电源模块睡眠设置",
+      "label": "睡眠设置"
+    }
+  },
+  "security": {
+    "description": "安全配置设置",
+    "title": "安全设置",
+    "button_backupKey": "备份密钥",
+    "adminChannelEnabled": {
+      "description": "允许传入设备通过不安全的旧版管理通道进行控制",
+      "label": "允许旧版管理"
+    },
+    "enableDebugLogApi": {
+      "description": "通过串口输出实时调试日志，通过蓝牙查看和导出位置信息和已隐藏的设备日志",
+      "label": "启用调试日志 API"
+    },
+    "managed": {
+      "description": "启用此选项后，设备配置选项只能通过远程管理节点以管理员消息的形式进行远程更改。除非已设置至少一个合适的远程管理节点，并且公钥已存储在上述字段之一中，否则请勿启用此选项。",
+      "label": "管理"
+    },
+    "privateKey": {
+      "description": "用于与远程设备连接创建的共享密钥",
+      "label": "私钥"
+    },
+    "publicKey": {
+      "description": "将此密钥发送给网格上的其他节点，以便它们计算共享密钥",
+      "label": "公钥"
+    },
+    "primaryAdminKey": {
+      "description": "授权向该节点发送管理信息的一级管理员公钥。",
+      "label": "一级管理员密钥"
+    },
+    "secondaryAdminKey": {
+      "description": "授权向该节点发送管理信息的二级管理员公钥。",
+      "label": "二级管理员密钥"
+    },
+    "serialOutputEnabled": {
+      "description": "通过 Stream API 进行串行控制台",
+      "label": "串口输出启用"
+    },
+    "tertiaryAdminKey": {
+      "description": "授权向该节点发送管理信息的三级管理员公钥",
+      "label": "三级管理员密钥"
+    },
+    "adminSettings": {
+      "description": "管理员设置",
+      "label": "管理设置"
+    },
+    "loggingSettings": {
+      "description": "日志设置",
+      "label": "日志设置"
+    }
+  },
+  "user": {
+    "title": "用户设置",
+    "description": "配置您的设备名称和身份设置",
+    "longName": {
+      "label": "长名称",
+      "description": "您的完整显示名称 (1-40 个字符)",
+      "validation": {
+        "min": "长名称必须至少 1 个字符",
+        "max": "长名字不能超过 40 个字符"
+      }
+    },
+    "shortName": {
+      "label": "短名称",
+      "description": "您的短名称 (2-4个字符)",
+      "validation": {
+        "min": "短名称必须至少 2 个字符",
+        "max": "短名称必须至少 4 个字符"
+      }
+    },
+    "isUnmessageable": {
+      "label": "无法发送消息",
+      "description": "用于标识无人值守节点或基础设施节点，从而对永远不会响应的节点禁用消息功能。"
+    },
+    "isLicensed": {
+      "label": "业余无线电模式（HAM）",
+      "description": "如果您是已许可的业余无线电操作员，请启用此选项可禁用加密且与默认的Meshtastic 网络不兼容。"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "emptyState": "Nic nie znaleziono.",
+  "page": {
+    "title": "Menu poleceń"
+  },
+  "pinGroup": {
+    "label": "Przypnij grupę poleceń"
+  },
+  "unpinGroup": {
+    "label": "Odepnij grupę poleceń"
+  },
+  "goto": {
+    "label": "Idź do",
+    "command": {
+      "messages": "Wiadomości",
+      "map": "Mapa",
+      "config": "Konfiguracja",
+      "nodes": "Węzeł"
+    }
+  },
+  "manage": {
+    "label": "Zarządzaj",
+    "command": {
+      "switchNode": "Zmień węzeł",
+      "connectNewNode": "Podłącz nowe urządzenie"
+    }
+  },
+  "contextual": {
+    "label": "Kontekstowy",
+    "command": {
+      "qrCode": "Kod QR",
+      "qrGenerator": "Generator",
+      "qrImport": "Zaimportuj",
+      "scheduleShutdown": "Zaplanowane wyłączenie",
+      "scheduleReboot": "Zrestartuj urządzenie",
+      "resetNodeDb": "Usuń bazę węzłów",
+      "dfuMode": "Wejdź w tryb DFU",
+      "factoryResetDevice": "Przywracanie ustawień fabrycznych urządzenia",
+      "factoryResetConfig": "Przywracanie ustawień fabrycznych konfiguracji",
+      "disconnect": "Rozłącz"
+    }
+  },
+  "debug": {
+    "label": "Debugowanie",
+    "command": {
+      "reconfigure": "Ponowna konfiguracja",
+      "clearAllStoredMessages": "Wyczyść wszystkie zachowane wiadomości",
+      "clearAllStores": "Wyczyść całą pamięć lokalną"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "page": {
+    "title": "Connettiti a un dispositivo Meshtastic",
+    "description": "Aggiungi una connessione a un dispositivo tramite HTTP, Bluetooth, o Seriale. Le connessioni salvate verranno memorizzate nel browser."
+  },
+  "connectionType_ble": "BLE",
+  "connectionType_serial": "Seriale",
+  "connectionType_network": "Rete",
+  "deleteConnection": "Elimina connessione",
+  "areYouSure": "Questo rimuoverà {{name}}. Non puoi annullare questa azione.",
+  "moreActions": "Altre azioni",
+  "noConnections": {
+    "title": "Ancora nessuna connessione.",
+    "description": "Crea la tua prima connessione. La connessione avverrà immediatamente e verrà salvata per dopo."
+  },
+  "lastConnectedAt": "Ultima connessione: {{date}}",
+  "neverConnected": "Mai connesso",
+  "toasts": {
+    "connected": "Connesso",
+    "nowConnected": "{{name}} ora è connesso",
+    "nowDisconnected": "{{name}} ora sono disconnessi",
+    "disconnected": "Disconnesso",
+    "failed": "Connessione fallita",
+    "checkConnetion": "Controlla il tuo dispositivo o le impostazioni e riprova",
+    "defaultSet": "Insieme predefinito",
+    "defaultConnection": "La connessione predefinita è ora {{nameisconnected}}",
+    "deleted": "Eliminato",
+    "deletedByName": "{{name}} è stato rimosso",
+    "pickConnectionAgain": "Impossibile connettersi. Potrebbe essere necessario riselezionare il dispositivo o la porta.",
+    "added": "Connessione aggiunta",
+    "savedByName": "{{name}} salvato.",
+    "savedCantConnect": "La connessione è stata salvata ma non è stato possibile connettersi."
+  }
+}

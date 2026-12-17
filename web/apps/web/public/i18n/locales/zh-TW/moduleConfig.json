@@ -1,0 +1,448 @@
+{
+  "page": {
+    "tabAmbientLighting": "周圍光照",
+    "tabAudio": "音頻",
+    "tabCannedMessage": "罐頭訊息",
+    "tabDetectionSensor": "檢測傳感器",
+    "tabExternalNotification": "外部通知",
+    "tabMqtt": "MQTT",
+    "tabNeighborInfo": "相鄰設備資訊",
+    "tabPaxcounter": "客流量計數",
+    "tabRangeTest": "範圍測試",
+    "tabSerial": "序列埠",
+    "tabStoreAndForward": "儲存轉發",
+    "tabTelemetry": "遙測"
+  },
+  "ambientLighting": {
+    "title": "環境燈光設定",
+    "description": "環境燈光模組的相關設定",
+    "ledState": {
+      "label": "LED 狀態",
+      "description": "設定 LED 開啟或關閉"
+    },
+    "current": {
+      "label": "當前",
+      "description": "設定 LED 輸出電流，預設值為 10"
+    },
+    "red": {
+      "label": "紅色",
+      "description": "設定紅色 LED 亮度，數值範圍為 0-255"
+    },
+    "green": {
+      "label": "綠色",
+      "description": "設定綠色 LED 亮度，數值範圍為 0-255"
+    },
+    "blue": {
+      "label": "藍色",
+      "description": "設定藍色 LED 亮度，數值範圍為 0-255"
+    }
+  },
+  "audio": {
+    "title": "音訊設定",
+    "description": "音訊模組的相關設定",
+    "codec2Enabled": {
+      "label": "已啟用 Codec 2",
+      "description": "啟用 Codec 2 音訊編碼"
+    },
+    "pttPin": {
+      "label": "PTT 腳位",
+      "description": "用於 PTT 的 GPIO 腳位"
+    },
+    "bitrate": {
+      "label": "位元率",
+      "description": "音訊編碼使用的位元率"
+    },
+    "i2sWs": {
+      "label": "i2S WS 腳位",
+      "description": "用於 i2S WS 的 GPIO 腳位"
+    },
+    "i2sSd": {
+      "label": "i2S SD 腳位",
+      "description": "用於 i2S SD 的 GPIO 腳位"
+    },
+    "i2sDin": {
+      "label": "i2S DIN 腳位",
+      "description": "用於 i2S DIN 的 GPIO 腳位"
+    },
+    "i2sSck": {
+      "label": "i2S SCK 腳位",
+      "description": "用於 i2S SCK 的 GPIO 腳位"
+    }
+  },
+  "cannedMessage": {
+    "title": "罐頭訊息設定",
+    "description": "罐頭訊息模組的相關設定",
+    "moduleEnabled": {
+      "label": "已啟用模組",
+      "description": "啟用罐頭訊息"
+    },
+    "rotary1Enabled": {
+      "label": "已啟用旋轉編碼器 #1",
+      "description": "啟用旋轉編碼器"
+    },
+    "inputbrokerPinA": {
+      "label": "編碼器腳位 A",
+      "description": "編碼器埠 A 的 GPIO 腳位值（1-39）"
+    },
+    "inputbrokerPinB": {
+      "label": "編碼器腳位 B",
+      "description": "編碼器埠 B 的 GPIO 腳位值（1-39）"
+    },
+    "inputbrokerPinPress": {
+      "label": "編碼器按壓腳位",
+      "description": "編碼器按壓的 GPIO 腳位值（1-39）"
+    },
+    "inputbrokerEventCw": {
+      "label": "順時針事件",
+      "description": "選擇輸入事件。"
+    },
+    "inputbrokerEventCcw": {
+      "label": "逆時針事件",
+      "description": "選擇輸入事件。"
+    },
+    "inputbrokerEventPress": {
+      "label": "按壓事件",
+      "description": "選擇輸入事件"
+    },
+    "updown1Enabled": {
+      "label": "已啟用上下編碼器",
+      "description": "啟用上／下編碼器"
+    },
+    "allowInputSource": {
+      "label": "允許輸入來源",
+      "description": "從以下選擇：_any、rotEnc1、upDownEnc1、cardkb"
+    },
+    "sendBell": {
+      "label": "傳送響鈴",
+      "description": "每則訊息附帶傳送響鈴字元"
+    }
+  },
+  "detectionSensor": {
+    "title": "偵測感測器設定",
+    "description": "偵測感測器模組的相關設定",
+    "enabled": {
+      "label": "已啟用",
+      "description": "啟用或停用偵測感測器模組"
+    },
+    "minimumBroadcastSecs": {
+      "label": "最短廣播間隔秒數",
+      "description": "偵測到狀態變化時，向 mesh 傳送訊息的最短間隔秒數"
+    },
+    "stateBroadcastSecs": {
+      "label": "狀態廣播間隔秒數",
+      "description": "無論狀態是否變化，定期向 mesh 傳送目前狀態訊息的間隔秒數"
+    },
+    "sendBell": {
+      "label": "傳送響鈴",
+      "description": "於警示訊息中附帶傳送 ASCII 響鈴字元"
+    },
+    "name": {
+      "label": "顯示名稱",
+      "description": "用於格式化傳送至 mesh 的訊息，最多 20 個字元"
+    },
+    "monitorPin": {
+      "label": "監控腳位",
+      "description": "用於監控狀態變化的 GPIO 腳位"
+    },
+    "detectionTriggerType": {
+      "label": "偵測觸發類型",
+      "description": "要使用的觸發事件類型"
+    },
+    "usePullup": {
+      "label": "使用上拉電阻",
+      "description": "是否對 GPIO 腳位使用 INPUT_PULLUP 模式"
+    }
+  },
+  "externalNotification": {
+    "title": "外部通知設定",
+    "description": "設定外部通知模組",
+    "enabled": {
+      "label": "已啟用模組",
+      "description": "啟用外部通知"
+    },
+    "outputMs": {
+      "label": "輸出毫秒數",
+      "description": "輸出毫秒數"
+    },
+    "output": {
+      "label": "輸出",
+      "description": "輸出"
+    },
+    "outputVibra": {
+      "label": "輸出震動",
+      "description": "輸出震動"
+    },
+    "outputBuzzer": {
+      "label": "輸出蜂鳴器",
+      "description": "輸出蜂鳴器"
+    },
+    "active": {
+      "label": "作用中",
+      "description": "作用中"
+    },
+    "alertMessage": {
+      "label": "警示訊息",
+      "description": "警示訊息"
+    },
+    "alertMessageVibra": {
+      "label": "警示訊息震動",
+      "description": "警示訊息震動"
+    },
+    "alertMessageBuzzer": {
+      "label": "警示訊息蜂鳴器",
+      "description": "警示訊息蜂鳴器"
+    },
+    "alertBell": {
+      "label": "警示響鈴",
+      "description": "收到響鈴時是否應觸發警示？"
+    },
+    "alertBellVibra": {
+      "label": "警示響鈴震動",
+      "description": "警示響鈴震動"
+    },
+    "alertBellBuzzer": {
+      "label": "警示響鈴蜂鳴器",
+      "description": "警示響鈴蜂鳴器"
+    },
+    "usePwm": {
+      "label": "使用 PWM",
+      "description": "使用 PWM"
+    },
+    "nagTimeout": {
+      "label": "持續提醒逾時",
+      "description": "持續提醒逾時"
+    },
+    "useI2sAsBuzzer": {
+      "label": "使用 I²S 腳位作為蜂鳴器",
+      "description": "將 I²S 腳位指定為蜂鳴器輸出"
+    }
+  },
+  "mqtt": {
+    "title": "MQTT 設定",
+    "description": "MQTT 模組的相關設定",
+    "enabled": {
+      "label": "已啟用",
+      "description": "啟用或停用 MQTT"
+    },
+    "address": {
+      "label": "MQTT 伺服器位址",
+      "description": "用於預設／自訂伺服器的 MQTT 伺服器位址"
+    },
+    "username": {
+      "label": "MQTT 使用者名稱",
+      "description": "用於預設／自訂伺服器的 MQTT 使用者名稱"
+    },
+    "password": {
+      "label": "MQTT 密碼",
+      "description": "用於預設／自訂伺服器的 MQTT 密碼"
+    },
+    "encryptionEnabled": {
+      "label": "已啟用加密",
+      "description": "啟用或停用 MQTT 加密。注意：若未啟用此選項，所有訊息將以未加密方式傳送至 MQTT 代理伺服器，即使您的上行頻道已設定加密金鑰亦然。這包含位置資料。"
+    },
+    "jsonEnabled": {
+      "label": "已啟用 JSON",
+      "description": "是否透過 MQTT 傳送／接收 JSON 封包"
+    },
+    "tlsEnabled": {
+      "label": "已啟用 TLS",
+      "description": "啟用或停用 TLS"
+    },
+    "root": {
+      "label": "根話題",
+      "description": "用於預設／自訂伺服器的 MQTT 根主題"
+    },
+    "proxyToClientEnabled": {
+      "label": "已啟用 MQTT 用戶端代理",
+      "description": "利用網路連線將 MQTT 訊息代理至用戶端。"
+    },
+    "mapReportingEnabled": {
+      "label": "已啟用地圖回報",
+      "description": "您的節點將定期向已設定的 MQTT 伺服器傳送未加密的地圖回報封包，內容包含 ID、短名稱與完整名稱、大約位置、硬體型號、角色、韌體版本、LoRa 地區、數據機預設值及主要頻道名稱。"
+    },
+    "mapReportSettings": {
+      "publishIntervalSecs": {
+        "label": "地圖回報發布間隔(秒)",
+        "description": "發布地圖回報的間隔秒數"
+      },
+      "positionPrecision": {
+        "label": "大約位置",
+        "description": "所分享的位置將精確至此距離範圍內",
+        "options": {
+          "metric_km23": "23 公里以內",
+          "metric_km12": "12 公里以內",
+          "metric_km5_8": "5.8 公里以內",
+          "metric_km2_9": "2.9 公里以內",
+          "metric_km1_5": "1.5 公里以內",
+          "metric_m700": "700 公尺以內",
+          "metric_m350": "350 公尺以內",
+          "metric_m200": "200 公尺以內",
+          "metric_m90": "90 公尺以內",
+          "metric_m50": "50 公尺以內",
+          "imperial_mi15": "15英里以內",
+          "imperial_mi7_3": "7.3英里以內",
+          "imperial_mi3_6": "3.6英里以內",
+          "imperial_mi1_8": "1.8英里以內",
+          "imperial_mi0_9": "0.9英里以內",
+          "imperial_mi0_5": "0.5英里以內",
+          "imperial_mi0_2": "0.2英里以內",
+          "imperial_ft600": "600英尺以內",
+          "imperial_ft300": "300英尺以內",
+          "imperial_ft150": "150英尺以內"
+        }
+      }
+    }
+  },
+  "neighborInfo": {
+    "title": "鄰居資訊設定",
+    "description": "鄰居資訊模組的相關設定",
+    "enabled": {
+      "label": "已啟用",
+      "description": "啟用或停用鄰居資訊模組"
+    },
+    "updateInterval": {
+      "label": "更新間隔",
+      "description": "向 mesh 傳送鄰居資訊的間隔秒數"
+    }
+  },
+  "paxcounter": {
+    "title": "設定",
+    "description": "模組的相關設定",
+    "enabled": {
+      "label": "已啟用模組",
+      "description": "啟用 Paxcounter"
+    },
+    "paxcounterUpdateInterval": {
+      "label": "更新間隔(秒)",
+      "description": "傳送 Paxcounter 封包之間的等待時間"
+    },
+    "wifiThreshold": {
+      "label": "WiFi RSSI 門檻值",
+      "description": "計數器遞增所需的 WiFi RSSI 等級，預設為 -80。"
+    },
+    "bleThreshold": {
+      "label": "BLE RSSI 門檻值",
+      "description": "計數器遞增所需的 BLE RSSI 等級，預設為 -80。"
+    }
+  },
+  "rangeTest": {
+    "title": "距離測試設定",
+    "description": "距離測試模組的相關設定",
+    "enabled": {
+      "label": "已啟用模組",
+      "description": "啟用距離測試"
+    },
+    "sender": {
+      "label": "訊息間隔",
+      "description": "傳送測試封包之間的等待時間"
+    },
+    "save": {
+      "label": "儲存 CSV 至儲存裝置",
+      "description": "僅限 ESP32"
+    }
+  },
+  "serial": {
+    "title": "序列埠設定",
+    "description": "序列埠模組的相關設定",
+    "enabled": {
+      "label": "已啟用模組",
+      "description": "啟用序列埠輸出"
+    },
+    "echo": {
+      "label": "回聲",
+      "description": "您傳送的所有封包都將回傳至您的裝置"
+    },
+    "rxd": {
+      "label": "接收腳位",
+      "description": "將 GPIO 腳位設定為您已配置的 RXD 腳位。"
+    },
+    "txd": {
+      "label": "傳輸腳位",
+      "description": "將 GPIO 腳位設定為您已配置的 TXD 腳位。"
+    },
+    "baud": {
+      "label": "鮑率",
+      "description": "序列埠鮑率"
+    },
+    "timeout": {
+      "label": "逾時",
+      "description": "等待封包視為「完成」的秒數"
+    },
+    "mode": {
+      "label": "模式",
+      "description": "選擇模式"
+    },
+    "overrideConsoleSerialPort": {
+      "label": "覆寫主控台序列埠",
+      "description": "若您有序列埠連接至主控台，此設定將予以覆寫。"
+    }
+  },
+  "storeForward": {
+    "title": "儲存轉發設定",
+    "description": "儲存轉發模組的相關設定",
+    "enabled": {
+      "label": "已啟用模組",
+      "description": "啟用儲存轉發"
+    },
+    "heartbeat": {
+      "label": "已啟用心跳",
+      "description": "啟用儲存轉發心跳"
+    },
+    "records": {
+      "label": "紀錄數目",
+      "description": "要儲存的記錄數量"
+    },
+    "historyReturnMax": {
+      "label": "歴史紀錄最大返回值",
+      "description": "最大回傳記錄數量"
+    },
+    "historyReturnWindow": {
+      "label": "歴史紀錄返回視窗",
+      "description": "回傳此時間區間內的記錄（分鐘）"
+    }
+  },
+  "telemetry": {
+    "title": "遙測設定",
+    "description": "遙測模組的相關設定",
+    "deviceUpdateInterval": {
+      "label": "裝置指標",
+      "description": "裝置資訊更新週期（秒）"
+    },
+    "environmentUpdateInterval": {
+      "label": "環境資訊更新週期（秒）",
+      "description": ""
+    },
+    "environmentMeasurementEnabled": {
+      "label": "已啟用模組",
+      "description": "啟用環境遙測"
+    },
+    "environmentScreenEnabled": {
+      "label": "顯示於螢幕上",
+      "description": "在 OLED 上顯示遙測模組"
+    },
+    "environmentDisplayFahrenheit": {
+      "label": "顯示華氏溫度",
+      "description": "以華氏顯示溫度"
+    },
+    "airQualityEnabled": {
+      "label": "已啟用空氣品質",
+      "description": "啟用空氣品質遙測"
+    },
+    "airQualityInterval": {
+      "label": "空氣品質更新間隔",
+      "description": "透過 mesh 傳送空氣品質資料的頻率"
+    },
+    "powerMeasurementEnabled": {
+      "label": "已啟用電源量測",
+      "description": "啟用電源量測遙測"
+    },
+    "powerUpdateInterval": {
+      "label": "電源更新間隔",
+      "description": "透過 mesh 傳送電源資料的頻率"
+    },
+    "powerScreenEnabled": {
+      "label": "已啟用電源螢幕",
+      "description": "啟用電源遙測螢幕"
+    }
+  }
+}

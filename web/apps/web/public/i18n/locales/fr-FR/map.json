@@ -1,0 +1,38 @@
+{
+  "maplibre": {
+    "GeolocateControl.FindMyLocation": "Trouver ma position",
+    "NavigationControl.ZoomIn": "Zoom +",
+    "NavigationControl.ZoomOut": "Zoom -",
+    "CooperativeGesturesHandler.WindowsHelpText": "Utiliser Ctrl + défilement pour zoomer sur la carte",
+    "CooperativeGesturesHandler.MacHelpText": "Utiliser ⌘ + défilement pour zoomer sur la carte",
+    "CooperativeGesturesHandler.MobileHelpText": "Utiliser les doigts pour déplacer la carte"
+  },
+  "layerTool": {
+    "nodeMarkers": "Afficher les nœuds",
+    "directNeighbors": "Afficher les connexions directes",
+    "remoteNeighbors": "Afficher les connexions distantes",
+    "positionPrecision": "Afficher la précision des positions",
+    "traceroutes": "Afficher les traceroutes",
+    "waypoints": "Afficher les points de cheminement"
+  },
+  "mapMenu": {
+    "locateAria": "Localiser mon nœud",
+    "layersAria": "Changer le style de carte"
+  },
+  "waypointDetail": {
+    "edit": "Modifier",
+    "description": "Description :",
+    "createdBy": "Édité par :",
+    "createdDate": "Créé :",
+    "updated": "Mis à jour :",
+    "expires": "Expire :",
+    "distance": "Distance :",
+    "bearing": "Orientation absolue :",
+    "lockedTo": "Verrouillé par :",
+    "latitude": "Latitude :",
+    "longitude": "Longitude :"
+  },
+  "myNode": {
+    "tooltip": "Cet appareil"
+  }
+}

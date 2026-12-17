@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (c) 2026 Meshtastic LLC
+
+     This program is free software: you can redistribute it and/or modify
+     it under the terms of the GNU General Public License as published by
+     the Free Software Foundation, either version 3 of the License, or
+     (at your option) any later version.
+
+     This program is distributed in the hope that it will be useful,
+     but WITHOUT ANY WARRANTY; without even the implied warranty of
+     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+     GNU General Public License for more details.
+
+     You should have received a copy of the GNU General Public License
+     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:scaleX="0.021718" android:scaleY="0.021718" android:translateX="-1.5301" android:translateY="-1.7473">
+        <path android:pathData="M381,268A340,340 0 0 1 865,268" android:strokeColor="#FFFFFF" android:strokeWidth="46" android:strokeLineCap="round" />
+        <path android:pathData="M444,343A243,243 0 0 1 802,343" android:strokeColor="#FFFFFF" android:strokeWidth="46" android:strokeLineCap="round" />
+        <path android:pathData="M513,413A145,145 0 0 1 733,413" android:strokeColor="#FFFFFF" android:strokeWidth="46" android:strokeLineCap="round" />
+        <path android:pathData="M625,425H625A35,35 0 0 1 660,460V590A35,35 0 0 1 625,625H625A35,35 0 0 1 590,590V460A35,35 0 0 1 625,425ZM580,605H670A8,8 0 0 1 678,613V647A8,8 0 0 1 670,655H580A8,8 0 0 1 572,647V613A8,8 0 0 1 580,605Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M500,645H750A72,72 0 0 1 822,717V1068A72,72 0 0 1 750,1140H500A72,72 0 0 1 428,1068V717A72,72 0 0 1 500,645ZM578,722H672A16,16 0 0 1 688,738V738A16,16 0 0 1 672,754H578A16,16 0 0 1 562,738V738A16,16 0 0 1 578,722ZM556,1030A16,16 0 1 0 588,1030A16,16 0 1 0 556,1030ZM609,1030A16,16 0 1 0 641,1030A16,16 0 1 0 609,1030ZM663,1030A16,16 0 1 0 695,1030A16,16 0 1 0 663,1030Z" android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+</vector>

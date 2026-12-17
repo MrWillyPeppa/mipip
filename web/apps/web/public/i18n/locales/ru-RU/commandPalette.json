@@ -1,0 +1,51 @@
+{
+  "emptyState": "Ничего не найдено",
+  "page": {
+    "title": "Меню команд"
+  },
+  "pinGroup": {
+    "label": "Закрепить меню"
+  },
+  "unpinGroup": {
+    "label": "Открепить меню"
+  },
+  "goto": {
+    "label": "Перейти в меню",
+    "command": {
+      "messages": "Сообщения",
+      "map": "Карта",
+      "config": "Настройка",
+      "nodes": "Узлы"
+    }
+  },
+  "manage": {
+    "label": "Управление узлами",
+    "command": {
+      "switchNode": "Сменить ноду",
+      "connectNewNode": "Подключить новую ноду"
+    }
+  },
+  "contextual": {
+    "label": "Контекстное меню",
+    "command": {
+      "qrCode": "QR-код",
+      "qrGenerator": "Генератор",
+      "qrImport": "Импортировать",
+      "scheduleShutdown": "Запланировать выключение",
+      "scheduleReboot": "Перезагрузить устройство",
+      "resetNodeDb": "Стереть базу данных нод",
+      "dfuMode": "Войти в режим DFU",
+      "factoryResetDevice": "Сброс устройства к заводским установкам",
+      "factoryResetConfig": "Сброс настроек к заводским установкам",
+      "disconnect": "Отключиться"
+    }
+  },
+  "debug": {
+    "label": "Debug",
+    "command": {
+      "reconfigure": "Настроить заново",
+      "clearAllStoredMessages": "Удалить все сохранённые сообщения",
+      "clearAllStores": "Очистить всё локальное хранилище"
+    }
+  }
+}

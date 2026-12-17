@@ -1,0 +1,59 @@
+{
+  "nodeDetail": {
+    "publicKeyEnabled": {
+      "label": "Chiave Pubblica Abilitata"
+    },
+    "noPublicKey": {
+      "label": "Nessuna Chiave Pubblica"
+    },
+    "directMessage": {
+      "label": "Messaggio Diretto {{shortName}}"
+    },
+    "favorite": {
+      "label": "Preferito",
+      "tooltip": "Aggiungi o rimuovi questo nodo dai tuoi preferiti"
+    },
+    "notFavorite": {
+      "label": "Non è un preferito"
+    },
+    "error": {
+      "label": "Errori",
+      "text": "Si è verificato un errore durante il recupero dei dettagli del nodo. Riprova più tardi."
+    },
+    "status": {
+      "heard": "Sentito",
+      "mqtt": "MQTT"
+    },
+    "elevation": {
+      "label": "Altezza"
+    },
+    "channelUtil": {
+      "label": "Utilizzo Canale"
+    },
+    "airtimeUtil": {
+      "label": "Utilizzo Airtime"
+    }
+  },
+  "nodesTable": {
+    "headings": {
+      "longName": "Nome Lungo",
+      "connection": "Connessione",
+      "lastHeard": "Ultimo Contatto",
+      "encryption": "Crittografia",
+      "model": "Modello",
+      "macAddress": "Indirizzo MAC"
+    },
+    "connectionStatus": {
+      "direct": "Diretto",
+      "away": "assente",
+      "viaMqtt": ", tramite MQTT"
+    }
+  },
+  "actions": {
+    "added": "Aggiunto",
+    "removed": "Rimosso",
+    "ignoreNode": "Ignora nodo",
+    "unignoreNode": "Non ignorare più",
+    "requestPosition": "Richiedi posizione"
+  }
+}

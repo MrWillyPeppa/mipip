@@ -1,0 +1,39 @@
+{
+  "page": {
+    "title": "Сообщения: {{chatName}}",
+    "placeholder": "Введите сообщение"
+  },
+  "emptyState": {
+    "title": "Выберите чат",
+    "text": "Пока нет сообщений"
+  },
+  "selectChatPrompt": {
+    "text": "Выберите канал или ноду для начала общения"
+  },
+  "sendMessage": {
+    "placeholder": "Введите ваше сообщение здесь...",
+    "sendButton": "Отправить"
+  },
+  "actionsMenu": {
+    "addReactionLabel": "Добавить реакцию",
+    "replyLabel": "Ответить"
+  },
+  "deliveryStatus": {
+    "delivered": {
+      "label": "Сообщение доставлено",
+      "displayText": "Сообщение доставлено"
+    },
+    "failed": {
+      "label": "Не удалось отправить сообщение",
+      "displayText": "Ошибка отправки"
+    },
+    "unknown": {
+      "label": "Статус сообщения неизвестен",
+      "displayText": "Неизвестное состояние"
+    },
+    "waiting": {
+      "label": "Отправка сообщения",
+      "displayText": "Ожидание отправки"
+    }
+  }
+}

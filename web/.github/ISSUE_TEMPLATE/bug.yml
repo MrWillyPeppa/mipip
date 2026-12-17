@@ -1,0 +1,199 @@
+name: Bug Report
+description: File a bug report.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the Meshtastic web client better by reporting a bug!
+
+        Please give as much detail as you can, and attach a diagnostics file. It's the fastest way for us to find the problem.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      description: |
+        Please check the [open](https://github.com/meshtastic/web/issues) and [closed](https://github.com/meshtastic/web/issues?q=is%3Aissue+is%3Aclosed) issues first. If yours is already there, add your details to it instead.
+      options:
+        - label: I searched the open and closed issues and this bug isn't already reported.
+          required: true
+        - label: I tried the latest version at https://client.meshtastic.org. If the bug only happens when self-hosted or served by the radio, I say so below.
+          required: true
+        - label: If my web client is self-hosted, I'm using the latest Docker image (`ghcr.io/meshtastic/web:latest`).
+          required: true
+        - label: This issue describes only one bug.
+          required: true
+
+  - type: input
+    id: web-version
+    attributes:
+      label: Web client version
+      description: Shown in **Settings › About › Versions**. If you can't connect, the diagnostics file includes it.
+      placeholder: "x.y.z"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection type
+      description: How are you connecting to your radio?
+      multiple: true
+      options:
+        - Bluetooth
+        - USB serial
+        - Wi-Fi / Ethernet (HTTP)
+        - Not connected / not applicable
+    validations:
+      required: true
+
+  - type: dropdown
+    id: hosted
+    attributes:
+      label: Where are you using the web client?
+      multiple: true
+      options:
+        - https://client.meshtastic.org
+        - Served by the radio (http://meshtastic.local or its IP address)
+        - Self-hosted or built from source
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: "Example: Chrome 143, Edge 143, Firefox 151"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Example: Windows 11, macOS 26.1, Android 16, Ubuntu 24.04"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: Radio model
+      description: Which radio (node) did you see the bug with?
+      placeholder: "Example: Heltec V3, RAK4631, Seeed T1000-E"
+    validations:
+      required: false
+
+  - type: input
+    id: firmware-version
+    attributes:
+      label: Radio firmware version
+      description: Shown in **Settings › About › Versions**, in the device menu, or on the radio's screen.
+      placeholder: "x.x.x.yyyyyyy"
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: |
+        What did you do for the bug to show up?
+
+        If you can't make it happen again reliably, describe as best you can what you were doing when it happened.
+      placeholder: |
+        1. Connect over '...'
+        2. Open '...'
+        3. Click '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ## How to get diagnostics
+
+        Reproduce the bug first, then save the file straight away so it covers what went wrong.
+
+        Click **Download diagnostics**. You'll find it:
+        - in **Settings › Help & documentation › Troubleshooting**
+        - on the "No radio connected" screen
+        - under a failed connection in the **Connections** panel
+
+        It saves a `meshtastic-diagnostics-….txt` file with the app's recent logs, including debug detail. Radio addresses, locations and keys are removed from it.
+
+        **If the app won't load at all**, save the browser console instead:
+        1. Open the browser's developer tools (F12, or Cmd+Option+I on a Mac) and select the **Console** tab.
+        2. Run `localStorage.setItem("mesh-debug", "1")` and reload the page, so the console shows debug logs too.
+        3. Reproduce the bug, then save the console:
+           - **Chrome or Edge:** right-click and choose **Save as…**
+           - **Firefox:** right-click and choose **Export Visible Messages To › File**
+
+        A saved console is not redacted and may contain IP addresses, so check it before attaching it.
+
+  - type: upload
+    id: diagnostics
+    attributes:
+      label: Diagnostics file
+      description: The file from **Download diagnostics**, or the saved console log if the app won't load (see above).
+    validations:
+      required: true
+      accept: ".txt,.log,.json"
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recordings
+      description: A picture or video is worth a thousand words. You can drag images and short videos into this box.
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Radio logs
+      description: |
+        Useful for connection problems. Connect the radio over USB, click **Open Serial Monitor** at https://flasher.meshtastic.org, reproduce the bug, then paste the output here.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: |
+        Anything else that might help, for instance:
+        * you use a VPN, proxy, or browser extensions that block content
+        * the radio is managed remotely or uses a custom admin key
+        * more than one tab or app is connected to the same radio
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our [Code of Conduct](https://meshtastic.org/docs/legal/conduct/).
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true

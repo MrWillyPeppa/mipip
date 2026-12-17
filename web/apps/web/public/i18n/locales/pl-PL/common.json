@@ -1,0 +1,164 @@
+{
+  "button": {
+    "apply": "Zastosuj",
+    "addConnection": "Dodaj połączenie",
+    "saveConnection": "Zapisz połączenie",
+    "backupKey": "Kopia zapasowa",
+    "cancel": "Anuluj",
+    "connect": "Połącz",
+    "clearMessages": "Wyczyść wiadomości",
+    "close": "Zamknij",
+    "confirm": "Potwierdź",
+    "delete": "Usuń",
+    "dismiss": "Zamknij",
+    "download": "Pobierz",
+    "disconnect": "Rozłącz",
+    "export": "Eksportuj",
+    "generate": "Wygeneruj",
+    "regenerate": "Wygeneruj ponownie",
+    "import": "Importuj",
+    "message": "Wiadomość",
+    "now": "Teraz",
+    "ok": "OK",
+    "print": "Drukuj",
+    "remove": "Usuń",
+    "requestNewKeys": "Żądaj nowych kluczy",
+    "requestPosition": "Poproś o pozycję",
+    "reset": "Zresetuj",
+    "retry": "Ponów",
+    "save": "Zapisz",
+    "setDefault": "Ustaw jako domyślne",
+    "unsetDefault": "Usuń ustawienia domyślne",
+    "scanQr": "Skanuj kod QR",
+    "traceRoute": "Śledź drogę",
+    "submit": "Prześlij"
+  },
+  "app": {
+    "title": "Meshtastic",
+    "fullTitle": "Klient webowy Meshtastic"
+  },
+  "loading": "Ładowanie...",
+  "unit": {
+    "cps": " CPS",
+    "dbm": "dBm",
+    "hertz": "Hz",
+    "hop": {
+      "one": "Skok",
+      "plural": "Skoki"
+    },
+    "hopsAway": {
+      "one": "{{count}} przeskoków",
+      "plural": "{{count}} przeskoków",
+      "unknown": "Nieznana ilość przeskoków"
+    },
+    "megahertz": "MHz",
+    "raw": "surowe",
+    "meter": {
+      "one": "Metr",
+      "plural": "Metrów",
+      "suffix": "m"
+    },
+    "kilometer": {
+      "one": "Kilometry (km)",
+      "plural": "kilometrów",
+      "suffix": "km"
+    },
+    "minute": {
+      "one": "Minuta",
+      "plural": "Minuty"
+    },
+    "hour": {
+      "one": "Godzina",
+      "plural": "Godzin"
+    },
+    "millisecond": {
+      "one": "Milisekunda",
+      "plural": "Milisekund",
+      "suffix": "ms"
+    },
+    "second": {
+      "one": "Sekunda",
+      "plural": "Sekund"
+    },
+    "day": {
+      "one": "Dzień",
+      "plural": "Dni",
+      "today": "Dziś",
+      "yesterday": "Wczoraj"
+    },
+    "month": {
+      "one": "Miesiąc",
+      "plural": "Miesięcy"
+    },
+    "year": {
+      "one": "Rok",
+      "plural": "Lata"
+    },
+    "snr": "SNR:",
+    "volt": {
+      "one": "Volt",
+      "plural": "Voltów",
+      "suffix": "V"
+    },
+    "record": {
+      "one": "Rekordy",
+      "plural": "Rekordy"
+    },
+    "degree": {
+      "one": "Stopień",
+      "plural": "Stopni",
+      "suffix": "°"
+    }
+  },
+  "security": {
+    "0bit": "Pusty",
+    "8bit": "8-bitowy",
+    "128bit": "128-bitowy",
+    "256bit": "256-bitowy"
+  },
+  "unknown": {
+    "longName": "Nieznany",
+    "shortName": "UNK",
+    "notAvailable": "Brak danych",
+    "num": "??"
+  },
+  "nodeUnknownPrefix": "!",
+  "unset": "Nieustawione",
+  "fallbackName": "Meshtastic {{last4}}",
+  "node": "Węzeł",
+  "formValidation": {
+    "unsavedChanges": "Niezapisane zmiany",
+    "tooBig": {
+      "string": "Zbyt długie, oczekiwano maksymalnie {{maximum}} znaków.",
+      "number": "Zbyt duża liczba, oczekiwano maksymalnie {{maximum}}.",
+      "bytes": "Zbyt duża liczba, oczekiwano maksymalnie {{params.maximum}} bajtów."
+    },
+    "tooSmall": {
+      "string": "Zbyt krótki, oczekiwano przynajmniej {{minimum}} znaków.",
+      "number": "Zbyt małe, oczekiwano liczby większej lub równej {{minimum}}."
+    },
+    "invalidFormat": {
+      "ipv4": "Nieprawidłowy format, oczekiwany adres IPv4.",
+      "key": "Nieprawidłowy format, oczekiwano klucza (PSK) zakodowanego w Base64."
+    },
+    "invalidType": {
+      "number": "Nieprawidłowy typ, oczekiwana liczba."
+    },
+    "pskLength": {
+      "0bit": "Klucz musi być pusty.",
+      "8bit": "Klucz musi być 8-bitowym kluczem (PSK).",
+      "128bit": "Klucz musi być 128-bitowym kluczem (PSK).",
+      "256bit": "Klucz musi być 256-bitowym kluczem (PSK)."
+    },
+    "required": {
+      "generic": "To pole jest wymagane.",
+      "managed": "Co najmniej jeden klucz administratora jest wymagany, jeśli węzeł jest zarządzany.",
+      "key": "Klucz jest wymagany."
+    },
+    "invalidOverrideFreq": {
+      "number": "Nieprawidłowy format, oczekiwano wartości w zakresie 410–930 MHz lub 0 (użyj wartości domyślnej)."
+    }
+  },
+  "yes": "Tak",
+  "no": "Nie"
+}

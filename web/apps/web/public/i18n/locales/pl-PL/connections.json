@@ -1,0 +1,34 @@
+{
+  "page": {
+    "title": "Połącz się z urządzeniem Meshtastic",
+    "description": "Dodaj połączenie z urządzeniem przez HTTP, Bluetooth lub Serial. Twoje zapisane połączenia zostaną zapisane w przeglądarce."
+  },
+  "connectionType_ble": "BLE",
+  "connectionType_serial": "Seryjny",
+  "connectionType_network": "Sieć",
+  "deleteConnection": "Usuń połączenie",
+  "areYouSure": "Spowoduje to usunięcie {{name}}. Nie możesz cofnąć tej akcji.",
+  "moreActions": "Więcej akcji",
+  "noConnections": {
+    "title": "Brak połączeń.",
+    "description": "Utwórz pierwsze połączenie. Zostanie ono natychmiast połączone i zapisane na później."
+  },
+  "lastConnectedAt": "Ostatnio połączony: {{date}}",
+  "neverConnected": "Nigdy nie połączone.",
+  "toasts": {
+    "connected": "Połączony",
+    "nowConnected": "{{name}} jest teraz połączony",
+    "nowDisconnected": "{{name}} jest teraz odłączony",
+    "disconnected": "Rozłączono",
+    "failed": "Połączenie nie powiodło się",
+    "checkConnetion": "Sprawdź swoje urządzenie lub ustawienia i spróbuj ponownie",
+    "defaultSet": "Ustawienie domyślne",
+    "defaultConnection": "Domyślnym połączeniem jest teraz {{nameisconnected}}",
+    "deleted": "Usunięto",
+    "deletedByName": "{{name}} został usunięty",
+    "pickConnectionAgain": "Nie można połączyć. Może być konieczne ponowne uruchomienie urządzenia/portu.",
+    "added": "Połączenie dodane",
+    "savedByName": "{{name}} zapisany.",
+    "savedCantConnect": "Połączenie zostało zapisane, ale nie udało się połączyć."
+  }
+}

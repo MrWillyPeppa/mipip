@@ -1,0 +1,130 @@
+name: Release Packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: 'Packages to release (comma-separated, or "all")'
+        required: false
+        default: "all"
+      bump:
+        description: "Semver bump (patch | minor | major)"
+        required: false
+        default: "patch"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # we commit the bumped versions back
+      pull-requests: write # and open a pull request with them
+      id-token: write # npm provenance
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+
+      - name: Set up workspace
+        uses: ./.github/actions/setup-workspace
+
+      - name: Resolve package list
+        id: pkgs
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event.inputs.packages }}" = "all" ] || [ -z "${{ github.event.inputs.packages }}" ]; then
+            mapfile -t ALL < <(ls -d packages/*)
+          else
+            IFS=',' read -ra ALL <<< "${{ github.event.inputs.packages }}"
+            ALL=("${ALL[@]/#/packages/}")
+          fi
+          # Only publish packages that are not marked "private": true
+          # (protobufs and ui are private workspace packages).
+          TARGETS=()
+          for dir in "${ALL[@]}"; do
+            if [ -f "$dir/package.json" ] && [ "$(node -p "require('./$dir/package.json').private === true")" = "false" ]; then
+              TARGETS+=("$dir")
+            else
+              echo "Skipping $dir (private or no package.json)"
+            fi
+          done
+          if [ "${#TARGETS[@]}" -eq 0 ]; then
+            echo "::error::No publishable (non-private) packages selected."
+            exit 1
+          fi
+          printf '%s\n' "${TARGETS[@]}" | paste -sd, - > targets.txt
+          echo "list=$(cat targets.txt)" >> "$GITHUB_OUTPUT"
+          echo "Targets: $(cat targets.txt)"
+
+      - name: Bump package.json versions (no git tag)
+        shell: bash
+        run: |
+          set -euo pipefail
+          BUMP="${{ github.event.inputs.bump }}"
+          IFS=',' read -ra TARGETS <<< "${{ steps.pkgs.outputs.list }}"
+          for dir in "${TARGETS[@]}"; do
+            if [ -f "$dir/package.json" ]; then
+              echo "Bumping $dir -> $BUMP"
+              (cd "$dir" && npm version "$BUMP" --no-git-tag-version --allow-same-version)
+            fi
+          done
+
+      - name: Commit version bumps
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add packages/*/package.json
+          if ! git diff --cached --quiet; then
+            git checkout -b version_bump
+            git commit -m "chore(release): bump package versions (${{ github.event.inputs.bump }})"
+            git push -u origin version_bump
+            gh pr create --title "Bump package versions" --body "Bump versions of npm packages" --base main --head version_bump
+            echo "Pushed to branch version_bump"
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Build selected packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          IFS=',' read -ra TARGETS <<< "${{ steps.pkgs.outputs.list }}"
+          for dir in "${TARGETS[@]}"; do
+            echo "Building $dir"
+            pnpm --filter "./$dir" run build
+          done
+
+      - name: Configure npm auth
+        shell: bash
+        run: |
+          set -euo pipefail
+          # pnpm/setup writes no ~/.npmrc, so write one for `npm whoami` and `pnpm publish`.
+          # The token stays an unexpanded ${NODE_AUTH_TOKEN} placeholder; steps using npm auth must set it.
+          npm config set --location=user registry https://registry.npmjs.org/
+          # shellcheck disable=SC2016 # intentionally unexpanded
+          echo '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' >> ~/.npmrc
+
+      - name: Publish to npm
+        shell: bash
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -euo pipefail
+          npm whoami --registry https://registry.npmjs.org/
+          IFS=',' read -ra TARGETS <<< "${{ steps.pkgs.outputs.list }}"
+          for dir in "${TARGETS[@]}"; do
+            if [ -f "$dir/package.json" ]; then
+              echo "Publishing $dir to npm…"
+              ( cd "$dir"
+                [ -d dist ] || pnpm run build
+                # pnpm rewrites workspace:* dependencies to exact versions and applies
+                # publishConfig; the bump commit lives on version_bump, not main.
+                pnpm publish --access public --provenance --no-git-checks
+              )
+            fi
+          done

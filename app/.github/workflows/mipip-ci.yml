@@ -1,0 +1,48 @@
+name: Mipip CI
+
+# The upstream workflows are gated to meshtastic/Meshtastic-Android, so this fork runs its checks through the same
+# reusable workflow with the inputs that need no upstream secrets: no screenshot validation (the reference images
+# carry the Meshtastic palette), no coverage upload and no desktop packaging matrix.
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mipip-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    uses: ./.github/workflows/reusable-check.yml
+    permissions:
+      contents: write      # dependency-graph submission on main (android-check)
+      pull-requests: write # Gradle job summary as a PR comment on failure
+    with:
+      run_lint: true
+      run_screenshot_tests: false
+      run_unit_tests: true
+      run_android_build: true
+      run_coverage: false
+      run_desktop_builds: false
+      upload_artifacts: false
+
+  # One stable name for branch protection: the reusable workflow's job names carry its shard task lists and change
+  # whenever upstream reshuffles them.
+  resultado:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Every check passed
+        run: test "${{ needs.check.result }}" = "success"

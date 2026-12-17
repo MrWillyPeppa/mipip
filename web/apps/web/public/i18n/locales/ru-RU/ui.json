@@ -1,0 +1,230 @@
+{
+  "navigation": {
+    "title": "Навигация",
+    "messages": "Сообщения",
+    "map": "Карта",
+    "settings": "Настройки",
+    "channels": "Каналы",
+    "radioConfig": "Настройка радио",
+    "deviceConfig": "Настройки устройства",
+    "moduleConfig": "Настройка модуля",
+    "manageConnections": "Управление подключениями",
+    "nodes": "Узлы"
+  },
+  "app": {
+    "title": "Meshtastic",
+    "logo": "Логотип Meshtastic"
+  },
+  "sidebar": {
+    "collapseToggle": {
+      "button": {
+        "open": "Открыть боковую панель",
+        "close": "Закрыть боковую панель"
+      }
+    },
+    "deviceInfo": {
+      "volts": "{{voltage}} вольт",
+      "firmware": {
+        "title": "Прошивка",
+        "version": "верс.{{version}}",
+        "buildDate": "Дата сборки: {{date}}"
+      }
+    }
+  },
+  "batteryStatus": {
+    "charging": "Зарядка {{level}}%",
+    "pluggedIn": "Заряжается ",
+    "title": "Батарея"
+  },
+  "search": {
+    "nodes": "Поиск нод...",
+    "channels": "Поиск каналов...",
+    "commandPalette": "Поиск команд..."
+  },
+  "toast": {
+    "positionRequestSent": {
+      "title": "Запрос местоположения отправлен"
+    },
+    "requestingPosition": {
+      "title": "Запрос местоположения, пожалуйста, подождите..."
+    },
+    "sendingTraceroute": {
+      "title": "Трассировка соединения, пожалуйста, подождите..."
+    },
+    "tracerouteSent": {
+      "title": "Трассировка отправлена"
+    },
+    "savedChannel": {
+      "title": "Сохраненный канал: {{channelName}}"
+    },
+    "messages": {
+      "pkiEncryption": {
+        "title": "Чат использует PKI-шифрование"
+      },
+      "pskEncryption": {
+        "title": "Чат использует PSK-шифрование."
+      }
+    },
+    "configSaveError": {
+      "title": "Ошибка при сохранении конфигурации",
+      "description": "Произошла ошибка при сохранении конфигурации"
+    },
+    "validationError": {
+      "title": "Обнаружены ошибки конфигурации",
+      "description": "Пожалуйста, исправьте ошибки конфигурации перед сохранением"
+    },
+    "saveSuccess": {
+      "title": "Сохранение конфигурации",
+      "description": "Изменение конфигурации {{case}} было сохранено"
+    },
+    "saveAllSuccess": {
+      "title": "Сохранено",
+      "description": "Все изменения были сохранены"
+    },
+    "favoriteNode": {
+      "title": "{{action}}{{nodeName}}{{direction}} в списке избранных",
+      "action": {
+        "added": "Добавлено",
+        "removed": "Удалено",
+        "to": "до",
+        "from": "от"
+      }
+    },
+    "ignoreNode": {
+      "title": "{{action}}{{nodeName}}{{direction}} игнорируется",
+      "action": {
+        "added": "Добавлено",
+        "removed": "Удалено",
+        "to": "до",
+        "from": "от"
+      }
+    }
+  },
+  "notifications": {
+    "copied": {
+      "label": "Скопировано!"
+    },
+    "copyToClipboard": {
+      "label": "Скопировать в буфер обмена"
+    },
+    "hidePassword": {
+      "label": "Скрыть пароль"
+    },
+    "showPassword": {
+      "label": "Показать пароль"
+    },
+    "deliveryStatus": {
+      "delivered": "Доставлено",
+      "failed": "Ошибка отправки",
+      "waiting": "Ожидание",
+      "unknown": "Неизвестно"
+    }
+  },
+  "general": {
+    "label": "Общие"
+  },
+  "hardware": {
+    "label": "Оборудование"
+  },
+  "metrics": {
+    "label": "Показатели"
+  },
+  "role": {
+    "label": "Роль"
+  },
+  "filter": {
+    "label": "Фильтр"
+  },
+  "advanced": {
+    "label": "Расширенные"
+  },
+  "clearInput": {
+    "label": "Очистить поле"
+  },
+  "resetFilters": {
+    "label": "Сбросить фильтры"
+  },
+  "nodeName": {
+    "label": "Имя/номер ноды",
+    "placeholder": "Meshtastic 1234"
+  },
+  "airtimeUtilization": {
+    "label": "Использование эфира (%)",
+    "short": "Исп. эфира (%)"
+  },
+  "batteryLevel": {
+    "label": "Уровень заряда батареи (%)",
+    "labelText": "Уровень заряда батареи (%): {{value}}"
+  },
+  "batteryVoltage": {
+    "label": "Напряжение батареи (В)",
+    "title": "Напряжение"
+  },
+  "channelUtilization": {
+    "label": "Использование канала (%)",
+    "short": "Исп. канала (%)"
+  },
+  "hops": {
+    "direct": "Прямой",
+    "label": "Количество хопов",
+    "text": "Количество хопов: {{value}}"
+  },
+  "lastHeard": {
+    "label": "Последний раз слышен",
+    "labelText": "Последний раз слышали в: {{value}}",
+    "nowLabel": "Только что"
+  },
+  "snr": {
+    "label": "Сигнал/Шум SNR (Дб)"
+  },
+  "favorites": {
+    "label": "Избранное"
+  },
+  "hide": {
+    "label": "Скрыть"
+  },
+  "showOnly": {
+    "label": "Показывать"
+  },
+  "viaMqtt": {
+    "label": "Подключено через MQTT"
+  },
+  "hopsUnknown": {
+    "label": "Неизвестное число хопов"
+  },
+  "showUnheard": {
+    "label": "Неизвестно время последней активности"
+  },
+  "language": {
+    "label": "Язык",
+    "changeLanguage": "Сменить язык"
+  },
+  "theme": {
+    "dark": "Темная",
+    "light": "Светлая",
+    "system": "Автоматически",
+    "changeTheme": "Сменить цветовую схему"
+  },
+  "errorPage": {
+    "title": "Упссс...",
+    "description1": "Мы очень сожалеем, но в веб-клиенте произошла ошибка, которая привела к его сбою. <br /> Это не должно было произойти, и мы прилагаем все усилия, чтобы исправить эту проблему.",
+    "description2": "Самый лучший способ предотвратить это повторение вам или кому-либо другим - сообщить нам об этой проблеме.",
+    "reportInstructions": "Пожалуйста, включите в свой отчет следующую информацию:",
+    "reportSteps": {
+      "step1": "Что вы делали, когда произошла ошибка",
+      "step2": "Что должно было произойти",
+      "step3": "Что действительно произошло",
+      "step4": "Любая другая важная информация"
+    },
+    "reportLink": "Вы можете сообщить о проблеме на нашем  <0>GitHub</0>",
+    "connectionsLink": "Вернуться к <0>подключениям</0>",
+    "detailsSummary": "Сведения об ошибке",
+    "errorMessageLabel": "Сообщение об ошибке:",
+    "stackTraceLabel": "Диагностический отчёт:",
+    "fallbackError": "{{error}}"
+  },
+  "footer": {
+    "text": "Работает на <0>▲ Vercel</0> | Meshtastic® является зарегистрированной торговой маркой Meshtastic LLC. | <1>Юридическая информация</1>",
+    "commitSha": "Хеш коммита (SHA): {{sha}}"
+  }
+}

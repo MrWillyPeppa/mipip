@@ -1,0 +1,458 @@
+{
+  "page": {
+    "title": "設定",
+    "tabUser": "用戶",
+    "tabChannels": "頻道",
+    "tabBluetooth": "藍芽",
+    "tabDevice": "裝置",
+    "tabDisplay": "顯示",
+    "tabLora": "LoRa",
+    "tabNetwork": "網路",
+    "tabPosition": "位置",
+    "tabPower": "電源",
+    "tabSecurity": "安全"
+  },
+  "sidebar": {
+    "label": "裝置設定"
+  },
+  "device": {
+    "title": "裝置設定",
+    "description": "裝置設定項目",
+    "buttonPin": {
+      "description": "自訂按鈕腳位",
+      "label": "按鈕腳位"
+    },
+    "buzzerPin": {
+      "description": "自訂蜂鳴器腳位",
+      "label": "蜂鳴器腳位"
+    },
+    "disableTripleClick": {
+      "description": "停用三次點擊",
+      "label": "停用三次點擊"
+    },
+    "doubleTapAsButtonPress": {
+      "description": "將雙擊視為按鈕觸發",
+      "label": "雙擊觸發按鈕"
+    },
+    "ledHeartbeatDisabled": {
+      "description": "停用預設閃爍 LED",
+      "label": " LED心跳已停用"
+    },
+    "nodeInfoBroadcastInterval": {
+      "description": "節點資訊廣播頻率",
+      "label": "節點資訊廣播間隔"
+    },
+    "posixTimezone": {
+      "description": "裝置的 POSIX 時區字串",
+      "label": "POSIX時區"
+    },
+    "rebroadcastMode": {
+      "description": "如何處理重新廣播",
+      "label": "轉發模式"
+    },
+    "role": {
+      "description": "裝置在 Mesh 網路中的角色",
+      "label": "角色"
+    }
+  },
+  "bluetooth": {
+    "title": "藍牙設定",
+    "description": "藍牙模組設定",
+    "note": "注意：部分裝置（如 ESP32）無法同時使用藍牙和 WiFi。",
+    "enabled": {
+      "description": "啟用或停用藍牙",
+      "label": "已啟用"
+    },
+    "pairingMode": {
+      "description": "PIN 碼配對模式。",
+      "label": "配對模式"
+    },
+    "pin": {
+      "description": "配對時使用的 PIN 碼",
+      "label": "Pin"
+    }
+  },
+  "display": {
+    "description": "裝置顯示設定",
+    "title": "顯示設定",
+    "headingBold": {
+      "description": "將標題文字加粗",
+      "label": "粗體標題"
+    },
+    "carouselDelay": {
+      "description": "切換視窗的速度",
+      "label": "輪播延遲"
+    },
+    "compassNorthTop": {
+      "description": "將北方固定於指南針頂部",
+      "label": "指南針北方朝上"
+    },
+    "displayMode": {
+      "description": "畫面版面配置",
+      "label": "顯示模式"
+    },
+    "displayUnits": {
+      "description": "顯示公制或英制單位",
+      "label": "顯示單位"
+    },
+    "flipScreen": {
+      "description": "將螢幕翻轉 180 度",
+      "label": "翻轉螢幕"
+    },
+    "gpsDisplayUnits": {
+      "description": "座標顯示格式",
+      "label": "GPS 顯示單位"
+    },
+    "oledType": {
+      "description": "連接至裝置的 OLED 螢幕類型",
+      "label": "OLED類型"
+    },
+    "screenTimeout": {
+      "description": "經過多久後關閉螢幕",
+      "label": "螢幕逾時"
+    },
+    "twelveHourClock": {
+      "description": "使用 12 小時制格式",
+      "label": "12 小時制"
+    },
+    "wakeOnTapOrMotion": {
+      "description": "點擊或移動時喚醒裝置",
+      "label": "點擊或移動喚醒"
+    }
+  },
+  "lora": {
+    "title": "Mesh網路設定",
+    "description": "LoRa 網狀網路設定",
+    "bandwidth": {
+      "description": "頻道頻寬（MHz）",
+      "label": "帶寬"
+    },
+    "boostedRxGain": {
+      "description": "啟用後可提升接收增益",
+      "label": "提升接收增益"
+    },
+    "codingRate": {
+      "description": "編碼率的分母",
+      "label": "編碼率"
+    },
+    "frequencyOffset": {
+      "description": "用於校正晶振誤差的頻率偏移量",
+      "label": "頻率偏移量"
+    },
+    "frequencySlot": {
+      "description": "LoRa 頻率頻道編號",
+      "label": "頻率槽"
+    },
+    "hopLimit": {
+      "description": "最大躍點數",
+      "label": "躍點限制"
+    },
+    "ignoreMqtt": {
+      "description": "不透過Mesh網路轉發 MQTT 訊息",
+      "label": "無視MQTT"
+    },
+    "modemPreset": {
+      "description": "無線電預設模式",
+      "label": "Modem 預設集"
+    },
+    "okToMqtt": {
+      "description": "設為啟用時，表示使用者同意將封包上傳至 MQTT。設為停用時，將要求遠端節點不轉發封包至 MQTT",
+      "label": "將消息轉發至MQTT"
+    },
+    "overrideDutyCycle": {
+      "description": "覆蓋工作週期/佔空比",
+      "label": "覆蓋工作週期/佔空比"
+    },
+    "overrideFrequency": {
+      "description": "覆蓋預設頻率",
+      "label": "覆蓋頻率"
+    },
+    "region": {
+      "description": "設定節點的地區",
+      "label": "地區"
+    },
+    "spreadingFactor": {
+      "description": "表示每個符號的啁啾數",
+      "label": "擴頻因子"
+    },
+    "transmitEnabled": {
+      "description": "啟用/停用 LoRa 無線電的傳輸（TX）",
+      "label": "傳輸已啟用"
+    },
+    "transmitPower": {
+      "description": "最大傳輸功率",
+      "label": "傳輸功率"
+    },
+    "usePreset": {
+      "description": "使用其中一個預定義的無線電預設模式",
+      "label": "使用預設模式"
+    },
+    "meshSettings": {
+      "description": "LoRa Mesh網路設定",
+      "label": "Mesh網路設定"
+    },
+    "waveformSettings": {
+      "description": "LoRa 波形設定",
+      "label": "波形設定"
+    },
+    "radioSettings": {
+      "label": "無線電設定",
+      "description": "LoRa 無線電設定"
+    }
+  },
+  "network": {
+    "title": "WiFi 設定",
+    "description": "WiFi 無線設定",
+    "note": "注意：部分裝置（ESP32）無法同時使用藍牙與 WiFi。",
+    "addressMode": {
+      "description": "位址指派方式選擇",
+      "label": "位址模式"
+    },
+    "dns": {
+      "description": "DNS 伺服器",
+      "label": "DNS"
+    },
+    "ethernetEnabled": {
+      "description": "啟用或停用乙太網路埠",
+      "label": "已啟用"
+    },
+    "gateway": {
+      "description": "預設閘道",
+      "label": "網閘"
+    },
+    "ip": {
+      "description": "IP 位址",
+      "label": "IP"
+    },
+    "psk": {
+      "description": "網路密碼",
+      "label": "PSK"
+    },
+    "ssid": {
+      "description": "網路名稱",
+      "label": "SSID"
+    },
+    "subnet": {
+      "description": "子網路遮罩",
+      "label": "子網"
+    },
+    "wifiEnabled": {
+      "description": "啟用或停用 WiFi 無線電",
+      "label": "已啟用"
+    },
+    "meshViaUdp": {
+      "label": "透過 UDP 建立 Mesh 網路"
+    },
+    "ntpServer": {
+      "label": "NTP 伺服器"
+    },
+    "rsyslogServer": {
+      "label": "Rsyslog 伺服器"
+    },
+    "ethernetConfigSettings": {
+      "description": "乙太網路埠設定",
+      "label": "乙太網路設定"
+    },
+    "ipConfigSettings": {
+      "description": "IP 設定",
+      "label": "IP 設定"
+    },
+    "ntpConfigSettings": {
+      "description": "NTP 設定",
+      "label": "NTP 設定"
+    },
+    "rsyslogConfigSettings": {
+      "description": "Rsyslog 設定",
+      "label": "Rsyslog 設定"
+    },
+    "udpConfigSettings": {
+      "description": "UDP over Mesh 設定",
+      "label": "UDP設置"
+    }
+  },
+  "position": {
+    "title": "位置設定",
+    "description": "位置模組的設定",
+    "broadcastInterval": {
+      "description": "您的位置在 Mesh 網路中的發送頻率",
+      "label": "廣播間隔"
+    },
+    "enablePin": {
+      "description": "GPS 模組啟用腳位覆寫",
+      "label": "啟用腳位"
+    },
+    "fixedPosition": {
+      "description": "不透過 GPS 取得定位，使用手動指定",
+      "label": "固定位置"
+    },
+    "gpsMode": {
+      "description": "設定裝置 GPS 為啟用、停用或不存在",
+      "label": "GPS 模式"
+    },
+    "gpsUpdateInterval": {
+      "description": "GPS 定位的取得頻率",
+      "label": "GPS 更新間隔"
+    },
+    "positionFlags": {
+      "description": "組成位置訊息時可選擇包含的欄位。選擇的欄位越多，訊息越大，將導致佔用更長的空中傳輸時間，並提高封包遺失的風險。",
+      "label": "位置旗標"
+    },
+    "receivePin": {
+      "description": "GPS 模組接收腳位覆寫",
+      "label": "接收腳位"
+    },
+    "smartPositionEnabled": {
+      "description": "僅在位置發生明顯變化時才發送位置",
+      "label": "啟用智慧位置"
+    },
+    "smartPositionMinDistance": {
+      "description": "發送位置更新前須移動的最短距離（單位：公尺）",
+      "label": "智慧位置最短距離"
+    },
+    "smartPositionMinInterval": {
+      "description": "發送位置更新前須經過的最短間隔（單位：秒）",
+      "label": "智慧位置最短間隔"
+    },
+    "transmitPin": {
+      "description": "GPS 模組發送腳位覆寫",
+      "label": "發送腳位"
+    },
+    "intervalsSettings": {
+      "description": "位置更新的發送頻率",
+      "label": "間隔"
+    },
+    "flags": {
+      "placeholder": "選擇位置旗標...",
+      "altitude": "海拔高度",
+      "altitudeGeoidalSeparation": "大地起伏高度",
+      "altitudeMsl": "高度基準為平均海平面",
+      "dop": "精度衰減因子（DOP），預設使用 PDOP",
+      "hdopVdop": "若已設定 DOP，改用 HDOP / VDOP 值取代 PDOP",
+      "numSatellites": "衛星數量",
+      "sequenceNumber": "序列號",
+      "timestamp": "時間戳記",
+      "unset": "取消設定",
+      "vehicleHeading": "載具航向",
+      "vehicleSpeed": "載具速度"
+    }
+  },
+  "power": {
+    "adcMultiplierOverride": {
+      "description": "用於調整電池電壓讀數",
+      "label": "ADC 倍率覆寫比值"
+    },
+    "ina219Address": {
+      "description": "INA219 電池監控器的位址",
+      "label": "INA219 位址"
+    },
+    "lightSleepDuration": {
+      "description": "裝置進入輕度睡眠的持續時間",
+      "label": "輕度睡眠持續時間"
+    },
+    "minimumWakeTime": {
+      "description": "裝置收到封包後保持喚醒的最短時間",
+      "label": "最短喚醒時間"
+    },
+    "noConnectionBluetoothDisabled": {
+      "description": "若裝置未收到藍牙連線，BLE 無線電將在此時間後停用",
+      "label": "無連線時停用藍牙"
+    },
+    "powerSavingEnabled": {
+      "description": "若由低電流來源供電（例如太陽能），請選擇此項以盡可能降低耗電量。",
+      "label": "啟用省電模式"
+    },
+    "shutdownOnBatteryDelay": {
+      "description": "使用電池時，節點將在此時間後自動關機，設為 0 則無限期運作",
+      "label": "電池供電關機延遲"
+    },
+    "superDeepSleepDuration": {
+      "description": "裝置進入超深度睡眠的持續時間",
+      "label": "超深度睡眠持續時間"
+    },
+    "powerConfigSettings": {
+      "description": "電源模組的設定",
+      "label": "電源設定"
+    },
+    "sleepSettings": {
+      "description": "電源模組的睡眠設定",
+      "label": "睡眠設定"
+    }
+  },
+  "security": {
+    "description": "安全性設定的相關設定",
+    "title": "安全性設定",
+    "button_backupKey": "備用金鑰",
+    "adminChannelEnabled": {
+      "description": "允許透過不安全的舊版管理頻道對裝置進行控制",
+      "label": "允許舊版管理"
+    },
+    "enableDebugLogApi": {
+      "description": "透過序列埠輸出即時除錯紀錄，並可透過藍牙檢視及匯出已遮蔽位置的裝置紀錄",
+      "label": "啟用除錯紀錄 API"
+    },
+    "managed": {
+      "description": "啟用後，裝置設定選項只能由遠端管理節點透過管理訊息進行遠端變更。除非已設定至少一個適當的遠端管理節點，且公開金鑰已儲存於上方欄位之一，否則請勿啟用此選項。",
+      "label": "受管理模式"
+    },
+    "privateKey": {
+      "description": "用於與遠端裝置建立共享金鑰",
+      "label": "私鑰"
+    },
+    "publicKey": {
+      "description": "發送給 Mesh 網路中的其他節點，使其能計算出共享密鑰",
+      "label": "公鑰"
+    },
+    "primaryAdminKey": {
+      "description": "授權向此節點發送管理訊息的主要公開金鑰",
+      "label": "主要管理金鑰"
+    },
+    "secondaryAdminKey": {
+      "description": "授權向此節點發送管理訊息的次要公開金鑰",
+      "label": "次要管理金鑰"
+    },
+    "serialOutputEnabled": {
+      "description": "透過 Stream API 的序列主控台",
+      "label": "啟用序列輸出"
+    },
+    "tertiaryAdminKey": {
+      "description": "授權向此節點發送管理訊息的第三把公開金鑰",
+      "label": "第三管理金鑰"
+    },
+    "adminSettings": {
+      "description": "管理設定",
+      "label": "管理設定"
+    },
+    "loggingSettings": {
+      "description": "紀錄設定",
+      "label": "紀錄設定"
+    }
+  },
+  "user": {
+    "title": "使用者設定",
+    "description": "設定您的裝置名稱與身分識別設定",
+    "longName": {
+      "label": "完整名稱",
+      "description": "您的完整顯示名稱（1-40 個字元）",
+      "validation": {
+        "min": "完整名稱至少須有 1 個字元",
+        "max": "完整名稱最多不可超過 40 個字元"
+      }
+    },
+    "shortName": {
+      "label": "簡短名稱",
+      "description": "您的縮寫名稱（2-4 個字元）",
+      "validation": {
+        "min": "簡短名稱至少須有 2 個字元",
+        "max": "簡短名稱最多不可超過 4 個字元"
+      }
+    },
+    "isUnmessageable": {
+      "label": "不接收訊息",
+      "description": "用於標識無人監控或基礎設施節點，使訊息功能對永遠不會回應的節點停用。"
+    },
+    "isLicensed": {
+      "label": "業餘無線電模式 (HAM)",
+      "description": "若您持有業餘無線電執照，可啟用此選項。啟用後將停用加密功能，且與預設的 Meshtastic 網路不相容。"
+    }
+  }
+}

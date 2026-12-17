@@ -1,0 +1,71 @@
+{
+  "page": {
+    "sectionLabel": "频道",
+    "channelName": "频道 {{channelName}}",
+    "broadcastLabel": "主要",
+    "channelIndex": "Ch {{index}}",
+    "import": "导入",
+    "export": "导出"
+  },
+  "validation": {
+    "pskInvalid": "请输入有效的 {{bits}} PSK。"
+  },
+  "settings": {
+    "label": "频道设置",
+    "description": "加密，MQTT & misc 设置"
+  },
+  "role": {
+    "label": "角色",
+    "description": "设备遥测数据通过主通道发送。只允许有一个主通道",
+    "options": {
+      "primary": "主要的",
+      "disabled": "已关闭",
+      "secondary": "SECONDARY"
+    }
+  },
+  "psk": {
+    "label": "共享密钥",
+    "description": "支持的 PSK 长度：256-bit, 128-bit, 8-bit, 空(0位)",
+    "generate": "创建"
+  },
+  "name": {
+    "label": "名称",
+    "description": "频道的唯一名称 <12字节，留空则使用默认值"
+  },
+  "uplinkEnabled": {
+    "label": "启用上传",
+    "description": "将本地MESH网络中的信息发送到MQTT"
+  },
+  "downlinkEnabled": {
+    "label": "启用下载",
+    "description": "从MQTT向本地MESH网络发送信息"
+  },
+  "positionPrecision": {
+    "label": "位置",
+    "description": "与频道共享位置的精度。可以禁用。",
+    "options": {
+      "none": "不共享位置",
+      "precise": "精确位置",
+      "metric_km23": "23公里以内",
+      "metric_km12": "12公里以内",
+      "metric_km5_8": "5.8公里内",
+      "metric_km2_9": "2.9公里以内",
+      "metric_km1_5": "1.5公里内",
+      "metric_m700": "700米以内",
+      "metric_m350": "350米以内",
+      "metric_m200": "200米内",
+      "metric_m90": "90米以内",
+      "metric_m50": "50米以内",
+      "imperial_mi15": "15英里以内",
+      "imperial_mi7_3": "7.3英里以内",
+      "imperial_mi3_6": "3.6英里以内",
+      "imperial_mi1_8": "1.8英里以内",
+      "imperial_mi0_9": "0.9英里以内",
+      "imperial_mi0_5": "0.5英里以内",
+      "imperial_mi0_2": "0.2英里以内",
+      "imperial_ft600": "600英尺内",
+      "imperial_ft300": "300英尺内",
+      "imperial_ft150": "150英尺内"
+    }
+  }
+}
