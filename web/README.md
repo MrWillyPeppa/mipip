@@ -1,3 +1,6 @@
+> **Mipip:** esta carpeta es el cliente web de Meshtastic **2.8.2 sin cambios propios**. Está en el repositorio para tener
+> todo en un lugar. Las funciones de Mipip están en la app ([`app/`](../app)); ver el [README principal](../README.md).
+
 <h1 align="center">Meshtastic Web</h1>
 
 <p align="center">

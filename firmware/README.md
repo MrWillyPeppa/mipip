@@ -1,3 +1,27 @@
+# Mipip: firmware
+
+Firmware de Meshtastic **2.7.26** con el módulo Mipip, que guarda en la radio los comandos configurados desde la app
+Mipip (como `#ping` o `#status`) y los responde aunque no haya un teléfono conectado. Todo lo demás es igual a
+Meshtastic 2.7.26, y sigue siendo compatible con las apps oficiales.
+
+Versión actual: **2.7.26.22ae9d2 (alfa)**, compilada para Heltec V3, Heltec V4 y RAK4631.
+
+| Qué | Dónde |
+|---|---|
+| Módulo Mipip | `src/modules/MipipModule.cpp`, `src/modules/MipipLogic.*` |
+| Pruebas | `test/test_mipip/`, `bin/mipip-e2e/` |
+| Release para el flasher | `bin/mipip-release.py`, `bin/mipip-release-notes.md` |
+
+Cómo funciona: [docs/FUNCIONALIDADES.md](../docs/FUNCIONALIDADES.md#3-firmware-mipip-la-radio-responde-sola) ·
+Cómo compilar y probar: [docs/DESARROLLO.md](../docs/DESARROLLO.md#firmware) ·
+Cambios: [CHANGELOG.md](../CHANGELOG.md)
+
+Mipip no está afiliado a Meshtastic. Meshtastic® es una marca registrada de Meshtastic LLC. Licencia [GPL-3.0](LICENSE).
+
+---
+
+El README original continúa a continuación.
+
 <div align="center" markdown="1">
 
 <img src=".github/meshtastic_logo.png" alt="Meshtastic Logo" width="80"/>

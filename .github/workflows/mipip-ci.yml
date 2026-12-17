@@ -36,14 +36,14 @@ jobs:
         with:
           filters: |
             app:
-              - 'app/**'
+              - 'app/**/!(*.md)' # Markdown alone runs nothing
               - '.github/workflows/mipip-ci.yml'
             firmware:
-              - 'firmware/**'
+              - 'firmware/**/!(*.md)' # Markdown alone runs nothing
               - '.gitmodules'
               - '.github/workflows/mipip-ci.yml'
             flasher:
-              - 'flasher/**'
+              - 'flasher/**/!(*.md)' # Markdown alone runs nothing
               - '.github/workflows/mipip-ci.yml'
 
   # Unit tests of every module and the debug APKs. Not run: spotless, detekt, Android lint, screenshot validation

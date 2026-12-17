@@ -7,12 +7,15 @@ Cliente para radios compatibles con Meshtastic®, para Android, Windows y Linux.
 
 - Agrega el nombre corto y las coordenadas a los mensajes de canal, con un interruptor por canal.
 - Responde comandos como `#ping` y `#status` en los canales que elijas.
-- Colores, nombre e identificadores propios.
+- Configura el firmware Mipip para que la radio responda sola, sin el teléfono.
+- Colores, nombre, íconos e identificadores propios.
+
+Versión actual: **1.0.0**. Detalle de cada función en [docs/FUNCIONALIDADES.md](../docs/FUNCIONALIDADES.md), cambios por
+versión en [CHANGELOG.md](../CHANGELOG.md) y cómo compilar y publicar en [docs/DESARROLLO.md](../docs/DESARROLLO.md#app).
+El código propio de Mipip está en las carpetas `mipip/` de cada módulo.
 
 Mipip no está afiliado al proyecto Meshtastic ni cuenta con su respaldo. Meshtastic® es una marca registrada de
 Meshtastic LLC. El código se distribuye bajo la licencia [GPL-3.0](LICENSE), igual que el original.
-
-> En desarrollo. Los iconos todavía son los del proyecto original y se reemplazarán antes de publicar una versión.
 
 ---
 
