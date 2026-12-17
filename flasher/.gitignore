@@ -100,5 +100,5 @@ sw.*
 # Claude Code worktrees
 .claude/worktrees/
 
-# Mipip builds copied in by mipip-firmware/bin/mipip-release.py; binaries stay out of git
+# Mipip builds copied in by firmware/bin/mipip-release.py; binaries stay out of git
 public/mipip-firmware/

@@ -16,10 +16,10 @@ Welcome to the Meshtastic Web Flasher - a user-friendly, robust tool designed fo
 To use the Meshtastic Web Flasher, simply visit [https://flasher.meshtastic.org](https://flasher.meshtastic.org). The website is designed to be intuitive and easy to navigate, allowing you to start flashing your devices right away.
 
 ## Mipip Alpha
-Mipip firmware builds appear in the firmware list under **Mipip Alpha** when the flasher serves them from `public/mipip-firmware/`. That folder is not in git; fill it from a firmware checkout after building the boards:
+Mipip firmware builds appear in the firmware list under **Mipip Alpha** when the flasher serves them from `public/mipip-firmware/`. That folder is not in git; fill it from `firmware/` of this repository after building the boards (run from `firmware/`):
 
 ```
-python bin/mipip-release.py --official 2.7.26.54e0d8d --notes <notes.md> --out <this repo>/public/mipip-firmware [env ...]
+python bin/mipip-release.py --official 2.7.26.54e0d8d --notes <notes.md> --out ../flasher/public/mipip-firmware [env ...]
 ```
 
 `--official` is the release the build is based on: board names, pictures and the ESP32 OTA loader come from it, and a board whose partition table differs from it is refused. Boards left out of the release show the Flash button disabled.

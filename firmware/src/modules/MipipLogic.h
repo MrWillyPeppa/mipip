@@ -1,6 +1,6 @@
 #pragma once
 // Mipip command answers: the parts with no radio, node database or clock, so they can be unit tested.
-// The app side of the protocol is DeviceProtocol.kt in mipip-app; both must change together.
+// The app side of the protocol is DeviceProtocol.kt in app/; both must change together.
 #include <cstddef>
 #include <cstdint>
 

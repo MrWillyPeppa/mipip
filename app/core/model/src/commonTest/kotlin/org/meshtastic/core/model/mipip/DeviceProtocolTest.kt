@@ -24,7 +24,7 @@ import kotlin.test.assertFalse
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
-/** The vectors here are the same as in test/test_mipip/test_main.cpp in mipip-firmware: change both or neither. */
+/** The vectors here are the same as in firmware/test/test_mipip/test_main.cpp: change both or neither. */
 class DeviceProtocolTest {
     private fun hex(s: String): ByteArray = s.replace(" ", "").chunked(2).map { it.toInt(16).toByte() }.toByteArray()
 

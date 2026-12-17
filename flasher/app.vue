@@ -156,7 +156,7 @@
           </a>
           <a
             v-if="!serialMonitorStore.isConnected"
-            href="https://github.com/MrWillyPeppa/mipip-flasher"
+            href="https://github.com/MrWillyPeppa/mipip"
             class="btn-secondary"
           >
             {{ $t('buttons.contribute') }}

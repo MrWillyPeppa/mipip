@@ -55,8 +55,8 @@ class UpdateChecker(private val httpClient: HttpClient) {
         }
 
     companion object {
-        private const val LATEST_RELEASE_URL = "https://api.github.com/repos/MrWillyPeppa/mipip-app/releases/latest"
-        private const val RELEASES_PAGE_URL = "https://github.com/MrWillyPeppa/mipip-app/releases"
+        private const val LATEST_RELEASE_URL = "https://api.github.com/repos/MrWillyPeppa/mipip/releases/latest"
+        private const val RELEASES_PAGE_URL = "https://github.com/MrWillyPeppa/mipip/releases"
 
         private val VERSION_REGEX = Regex("""(\d+)\.(\d+)\.(\d+)""")
 

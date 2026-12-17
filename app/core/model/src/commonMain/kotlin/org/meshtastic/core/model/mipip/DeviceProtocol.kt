@@ -18,7 +18,7 @@ package org.meshtastic.core.model.mipip
 
 /**
  * The messages the Mipip app and the Mipip firmware module exchange over `PRIVATE_APP`, so a radio can answer commands
- * by itself. Mirrors `MipipLogic.cpp` in mipip-firmware; both sides change together, and `DeviceProtocolTest` holds the
+ * by itself. Mirrors `MipipLogic.cpp` in firmware/; both sides change together, and `DeviceProtocolTest` holds the
  * byte vectors they share.
  *
  * Every message starts with `'M' 'P'`, the protocol [VERSION] and an operation byte. Numbers are little endian; text is

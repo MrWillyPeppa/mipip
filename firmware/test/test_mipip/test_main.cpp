@@ -1,4 +1,4 @@
-// Mipip command answers: protocol and parsing. The byte vectors are shared with DeviceProtocolTest.kt in mipip-app.
+// Mipip command answers: protocol and parsing. The byte vectors are shared with DeviceProtocolTest.kt in app/.
 #include "modules/MipipLogic.h"
 #include <Arduino.h> // declares setup() and loop() as the test runner expects
 #include <cstring>
@@ -22,7 +22,7 @@ static std::vector<uint8_t> hex(const char *s)
     return out;
 }
 
-// Shared with mipip-app
+// Shared with app/
 static const char *SET_GLOBAL_HEX = "4D 50 02 02 01 00 2C 01 02 07 46616D696C6961 00";
 static const char *SET_COMMAND_HEX = "4D 50 02 03 02 01 02 06 417669736F73 05 2350696E67 07 706F6E6720C3B1";
 static const char *GLOBAL_REPORT_HEX = "4D 50 02 81 01 00 2C 01 02 07 46616D696C6961 00 08 03";

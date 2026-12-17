@@ -1,0 +1,10 @@
+[submodule "firmware/protobufs"]
+	path = firmware/protobufs
+	url = https://github.com/meshtastic/protobufs.git
+[submodule "firmware/meshtestic"]
+	path = firmware/meshtestic
+	url = https://github.com/meshtastic/meshTestic
+[submodule "web/packages/sdk-kmp/vendor/meshtastic-sdk"]
+	path = web/packages/sdk-kmp/vendor/meshtastic-sdk
+	url = https://github.com/meshtastic/meshtastic-sdk.git
+	branch = main
