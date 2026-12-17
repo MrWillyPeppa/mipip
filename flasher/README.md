@@ -1,3 +1,26 @@
+# Mipip Flasher
+
+Sitio para instalar el firmware de Meshtastic y el firmware Mipip desde el navegador. Es el web-flasher de Meshtastic
+con el nombre, ícono y colores de Mipip, una sección **Mipip Alpha** para las compilaciones Mipip, y descarga desde el
+espejo abierto de Meshtastic.
+
+Todavía no está publicado en internet. Para usarlo en el computador:
+
+```
+pnpm install
+pnpm dev
+```
+
+Cómo cargar el firmware Mipip en la sección *Mipip Alpha*: [docs/DESARROLLO.md](../docs/DESARROLLO.md#publicar-firmware-en-el-flasher) ·
+Funciones: [docs/FUNCIONALIDADES.md](../docs/FUNCIONALIDADES.md#5-flasher-mipip) ·
+Cambios: [CHANGELOG.md](../CHANGELOG.md)
+
+Mipip no está afiliado a Meshtastic. Meshtastic® es una marca registrada de Meshtastic LLC. Licencia [GPL-3.0](LICENSE).
+
+---
+
+El README original continúa a continuación.
+
 [![Vercel](https://img.shields.io/static/v1?label=Powered%20by&message=Vercel&style=flat&logo=vercel&color=000000)](https://vercel.com?utm_source=meshtastic&utm_campaign=oss)
 [![CLA assistant](https://cla-assistant.io/readme/badge/meshtastic/web-flasher)](https://cla-assistant.io/meshtastic/web-flasher)
 

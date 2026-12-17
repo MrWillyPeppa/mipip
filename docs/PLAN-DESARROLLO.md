@@ -320,7 +320,7 @@ Pendiente:
 
 ## 10. Mantenimiento
 
-- El repositorio `mipip` no guarda el historial de los originales. Para traer una versión oficial nueva se aplica la diferencia entre la versión base y la nueva sobre la carpeta del proyecto (ver «Actualizar desde los originales» en el `README.md` de la raíz).
+- El repositorio `mipip` no guarda el historial de los originales. Para traer una versión oficial nueva se aplica la diferencia entre la versión base y la nueva sobre la carpeta del proyecto (ver la sección 9 de [DESARROLLO.md](DESARROLLO.md#9-traer-cambios-de-meshtastic)).
 - Revisar las versiones oficiales una vez al mes y seguir solo las estables.
 - Aplicar la diferencia en una rama, abrir un PR hacia `main` y repetir las pruebas de la sección 8.
 - Mantener la lógica del mensaje en un archivo propio por plataforma, con una sola llamada desde el código original. Así se reducen los conflictos al actualizar.
