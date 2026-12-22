@@ -1,6 +1,6 @@
 # Funcionalidades de Mipip
 
-Qué agrega Mipip a Meshtastic y cómo funciona cada cosa. Vale para la app 1.0.0 y el firmware 2.7.26.22ae9d2 (alfa). Las novedades de cada versión están en [CHANGELOG.md](../CHANGELOG.md).
+Qué agrega Mipip a Meshtastic y cómo funciona cada cosa. Vale para la app 1.0.1 y el firmware 2.7.26.06c4d0d (alfa). Las novedades de cada versión están en [CHANGELOG.md](../CHANGELOG.md).
 
 Todo se configura en la app, en **Ajustes → Mipip**.
 
@@ -117,7 +117,7 @@ Con el firmware Mipip, los comandos quedan guardados en la radio (`/prefs/mipip.
 | Sin teléfono | La radio no tiene temperatura, humedad ni presión: aparecen como `N/D` |
 | Placas STM32 | Sin el módulo, por falta de memoria |
 
-**Equipos con compilación Mipip:** Heltec V3, Heltec V4 y RAK4631. El firmware se basa en Meshtastic 2.7.26, que tiene compilación para 84 de los 100 equipos con soporte activo; los demás modelos se pueden agregar compilándolos (ver [DESARROLLO.md](DESARROLLO.md#firmware)).
+**Equipos con compilación Mipip:** Heltec V3, Heltec V4, Heltec T114, RAK4631, RAK4631 con pantalla e-ink, T-Echo, T-Echo InkHUD, T-Beam y T-LoRa V2.1-1.6. El firmware se basa en Meshtastic 2.7.26, que tiene compilación para 84 de los 100 equipos con soporte activo; los demás modelos se pueden agregar compilándolos (ver [DESARROLLO.md](DESARROLLO.md#firmware)).
 
 **Estado:** versión **alfa**. Pasó sus pruebas unitarias y una prueba de punta a punta con dos nodos simulados, pero todavía no se ha probado con radios reales. Falta comprobar en particular la respuesta por mensaje directo cifrado.
 

@@ -10,7 +10,7 @@ Cliente para radios compatibles con Meshtastic®, para Android, Windows y Linux.
 - Configura el firmware Mipip para que la radio responda sola, sin el teléfono.
 - Colores, nombre, íconos e identificadores propios.
 
-Versión actual: **1.0.0**. Detalle de cada función en [docs/FUNCIONALIDADES.md](../docs/FUNCIONALIDADES.md), cambios por
+Versión actual: **1.0.1**. Detalle de cada función en [docs/FUNCIONALIDADES.md](../docs/FUNCIONALIDADES.md), cambios por
 versión en [CHANGELOG.md](../CHANGELOG.md) y cómo compilar y publicar en [docs/DESARROLLO.md](../docs/DESARROLLO.md#app).
 El código propio de Mipip está en las carpetas `mipip/` de cada módulo.
 

@@ -8,7 +8,7 @@ Este repositorio reúne todas sus partes: la app, el firmware de las radios, el 
 
 | | |
 |---|---|
-| **Versión actual** | App **1.0.0** · Firmware **2.7.26.22ae9d2 (alfa)** · Protocolo app ↔ radio **v2** |
+| **Versión actual** | App **1.0.1** · Firmware **2.7.26.06c4d0d (alfa)** · Protocolo app ↔ radio **v2** |
 | **Descargas** | [Releases](https://github.com/MrWillyPeppa/mipip/releases) |
 | **Novedades por versión** | [CHANGELOG.md](CHANGELOG.md) |
 | **Licencia** | GPL-3.0, la misma de Meshtastic |
@@ -30,7 +30,7 @@ Todo lo demás funciona igual que en Meshtastic, y Mipip se comunica sin problem
 
 1. **Instala la app.** Descarga del [último Release](https://github.com/MrWillyPeppa/mipip/releases/latest) el APK (Android 8 o superior) o el EXE (Windows).
 2. **Conecta tu radio** por Bluetooth o USB, igual que con Meshtastic. Sirve cualquier radio con firmware Meshtastic 2.5.14 o posterior.
-3. **Opcional: instala el firmware Mipip** si quieres que la radio responda comandos sin el teléfono. Es una versión alfa, compilada por ahora para Heltec V3, Heltec V4 y RAK4631. Se instala con el flasher de [`flasher/`](flasher), en la sección *Mipip Alpha*. El flasher todavía no está publicado en internet: hay que ejecutarlo en el computador, como explica la [guía de desarrollo](docs/DESARROLLO.md#flasher).
+3. **Opcional: instala el firmware Mipip** si quieres que la radio responda comandos sin el teléfono. Es una versión alfa, compilada por ahora para Heltec V3, Heltec V4, Heltec T114, RAK4631, RAK4631 con pantalla e-ink, T-Echo, T-Echo InkHUD, T-Beam y T-LoRa V2.1-1.6. Se instala con el flasher de [`flasher/`](flasher), en la sección *Mipip Alpha*. El flasher todavía no está publicado en internet: hay que ejecutarlo en el computador, como explica la [guía de desarrollo](docs/DESARROLLO.md#flasher).
 
 ## Quiero trabajar en el código
 

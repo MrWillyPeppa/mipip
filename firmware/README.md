@@ -4,7 +4,7 @@ Firmware de Meshtastic **2.7.26** con el módulo Mipip, que guarda en la radio l
 Mipip (como `#ping` o `#status`) y los responde aunque no haya un teléfono conectado. Todo lo demás es igual a
 Meshtastic 2.7.26, y sigue siendo compatible con las apps oficiales.
 
-Versión actual: **2.7.26.22ae9d2 (alfa)**, compilada para Heltec V3, Heltec V4 y RAK4631.
+Versión actual: **2.7.26.06c4d0d (alfa)**, compilada para Heltec V3, Heltec V4, Heltec T114, RAK4631, RAK4631 con pantalla e-ink, T-Echo, T-Echo InkHUD, T-Beam y T-LoRa V2.1-1.6.
 
 | Qué | Dónde |
 |---|---|

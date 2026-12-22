@@ -1,8 +1,13 @@
-## Mipip 2.7.26.22ae9d2 (Alfa)
+## Mipip 2.7.26.06c4d0d (Alfa)
 
 Versión de prueba de Mipip, basada en Meshtastic 2.7.26.
 
-### Novedades
+### Arreglos de esta versión
+- **RAK4631 y otras placas nRF52:** leer o recibir la configuración usaba demasiada memoria y podía reiniciar el equipo. Si tienes la versión 22ae9d2, actualiza.
+- La radio ya no confirma que guardó los comandos si no quedaba espacio.
+- Una respuesta muy larga ya no termina en un carácter cortado.
+
+### Qué agrega Mipip
 - **Comandos en el equipo:** respuestas automáticas a comandos como `#ping` y `#status`, configuradas desde la app Mipip y guardadas en el equipo. Responde aunque el teléfono no esté conectado.
 - **Canal de respuesta:** cada comando puede responder en el canal que elijas.
 - **Variables en las respuestas:** las respuestas pueden incluir el nombre del nodo, el de quien preguntó, la batería y la posición.
