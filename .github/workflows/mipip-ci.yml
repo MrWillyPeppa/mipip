@@ -78,6 +78,8 @@ jobs:
           java-version: '25'
           distribution: jetbrains
           set-default: false
+          # Anonymous calls to GitHub's API share the runner's rate limit and can fail.
+          token: ${{ github.token }}
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v5
