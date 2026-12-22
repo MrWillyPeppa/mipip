@@ -6,8 +6,8 @@ Lo que cambió en cada versión de Mipip. Lo que viene de Meshtastic no se repit
 
 | Parte | Versión | Basada en | Estado |
 |---|---|---|---|
-| App (Android, Windows, Linux) | **1.0.0** | Meshtastic-Android 2.8.5 | Primera versión |
-| Firmware | **2.7.26.22ae9d2** | Meshtastic firmware 2.7.26 | Alfa: sin probar en radios reales |
+| App (Android, Windows, Linux) | **1.0.1** | Meshtastic-Android 2.8.5 | Sin probar con radios reales |
+| Firmware | **2.7.26.06c4d0d** | Meshtastic firmware 2.7.26 | Alfa: sin probar en radios reales |
 | Protocolo app ↔ radio | **v2** | — | |
 | Flasher | sin número propio | Meshtastic web-flasher `c6e0b6d` | No publicado en internet |
 | Web | sin cambios | Meshtastic web 2.8.2 | |
@@ -37,26 +37,32 @@ Cambios ya en `main` que saldrán en la próxima versión.
 - Un solo CI para todo el repositorio, que prueba solo las carpetas que cambian.
 - Documentación nueva: [funcionalidades](docs/FUNCIONALIDADES.md), [guía de desarrollo](docs/DESARROLLO.md) y este registro.
 
-### App
-- La app de escritorio busca actualizaciones en los Releases del nuevo repositorio, y **Acerca de** enlaza a él.
-- El `versionCode` sigue subiendo después del cambio de repositorio, así que Android acepta las actualizaciones sobre la 1.0.0.
-- **Arreglado:** al crear o editar un comando, el selector de destino de la respuesta quedaba cortado en el teléfono y su menú se descolocaba o no respondía. Ahora el destino se elige entre opciones visibles bajo la respuesta, el diálogo se puede desplazar y un canal que ya no está en la radio se muestra como tal en vez de quedar en blanco.
-- **Arreglado:** al conectar una radio con firmware Mipip, un mismo comando podía recibir dos respuestas, una de la app y otra de la radio.
-- **Arreglado:** si la radio respondía antes de que la app terminara de cargar sus ajustes, los comandos guardados en la app podían reemplazarse por los de la radio.
-- **Arreglado:** el chat rápido podía completar el mensaje hasta 200 bytes en canales donde el límite es 173.
-
-> La 1.0.0 de escritorio ya instalada sigue buscando actualizaciones en el repositorio antiguo, que ya no existe. No avisará de la próxima versión: hay que instalarla a mano una vez.
-
-### Firmware
-- **Arreglado:** leer o recibir la configuración ocupaba 1,7 KB de los 4 KB de pila de las placas nRF52 (como la RAK4631), con riesgo de reinicio.
-- **Arreglado:** una respuesta muy larga podía terminar en un carácter cortado, por ejemplo un emoji o una letra con tilde.
-- **Arreglado:** en nRF52, la radio confirmaba que había guardado los comandos aunque no quedara espacio.
-
 ### Flasher
 - Ya no intenta enviar estadísticas ni grabaciones de la sesión a Datadog, algo heredado del flasher de Meshtastic.
 - Las versiones preliminares solo se muestran si se pueden descargar.
 - Traducción al español completa, salvo el formulario de errores de Meshtastic, que está desactivado.
 - **Arreglado:** faltaba el fondo de la barra del monitor serial.
+
+---
+
+## App 1.0.1 — 22-12-2026
+
+[Release](https://github.com/MrWillyPeppa/mipip/releases/tag/v1.0.1) con el APK para Android y el EXE para Windows.
+
+### Arreglado
+- Al crear o editar un comando, el selector de destino de la respuesta quedaba cortado en el teléfono y su menú se descolocaba o no respondía. Ahora el destino se elige entre opciones visibles bajo la respuesta, el diálogo se puede desplazar y un canal que ya no está en la radio se muestra como tal en vez de quedar en blanco.
+- Al conectar una radio con firmware Mipip, un mismo comando podía recibir dos respuestas, una de la app y otra de la radio.
+- Si la radio respondía antes de que la app terminara de cargar sus ajustes, los comandos guardados en la app podían reemplazarse por los de la radio.
+- El chat rápido podía completar el mensaje hasta 200 bytes en canales donde el límite es 173.
+
+### Cambiado
+- La app de escritorio busca actualizaciones en los Releases del nuevo repositorio, y **Acerca de** enlaza a él.
+- El `versionCode` sigue subiendo después del cambio de repositorio, así que Android acepta las actualizaciones sobre la 1.0.0.
+
+### Conocido
+- Sin probar todavía con radios reales.
+
+> La 1.0.0 de escritorio ya instalada sigue buscando actualizaciones en el repositorio antiguo, que ya no existe. No avisará de la próxima versión: hay que instalarla a mano una vez.
 
 ---
 
@@ -79,6 +85,21 @@ Primera versión. [Release](https://github.com/MrWillyPeppa/mipip/releases/tag/v
 
 ### Conocido
 - Sin probar todavía con radios reales.
+
+---
+
+## Firmware 2.7.26.06c4d0d (alfa) — 22-12-2026
+
+Compilado para Heltec V3, Heltec V4, Heltec T114, RAK4631, RAK4631 con pantalla e-ink, T-Echo, T-Echo InkHUD, T-Beam y T-LoRa V2.1-1.6. Reemplaza a la 22ae9d2.
+
+### Arreglado
+- Leer o recibir la configuración ocupaba 1,7 KB de los 4 KB de pila de las placas nRF52 (como la RAK4631), con riesgo de reinicio.
+- Una respuesta muy larga podía terminar en un carácter cortado, por ejemplo un emoji o una letra con tilde.
+- En nRF52, la radio confirmaba que había guardado los comandos aunque no quedara espacio.
+
+### Pruebas
+- 11 de 11 pruebas unitarias del módulo y 21 de 21 comprobaciones de punta a punta con dos nodos simulados.
+- Sin probar todavía en radios reales, en especial en placas nRF52 y la respuesta por mensaje directo cifrado.
 
 ---
 
