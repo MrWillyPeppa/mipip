@@ -7,12 +7,15 @@ export default defineNuxtPlugin(() => {
   if (import.meta.client) {
     const config = useRuntimeConfig()
 
+    // Mipip: without an account of its own, nothing is recorded or sent anywhere.
+    if (!config.public.datadogApplicationId || !config.public.datadogClientToken) return
+
     // Initialize Datadog RUM
     datadogRum.init({
-      applicationId: config.public.datadogApplicationId || 'YOUR_APPLICATION_ID',
-      clientToken: config.public.datadogClientToken || 'YOUR_CLIENT_TOKEN',
+      applicationId: config.public.datadogApplicationId,
+      clientToken: config.public.datadogClientToken,
       site: 'us5.datadoghq.com',
-      service: 'meshtastic-web-flasher',
+      service: 'mipip-flasher',
       env: config.public.datadogEnv || 'production',
       // Specify a version number to identify the deployed version of your application in Datadog
       // version: '1.0.0',
@@ -23,9 +26,9 @@ export default defineNuxtPlugin(() => {
 
     // Initialize Datadog Logs (for precise counting, no sampling)
     datadogLogs.init({
-      clientToken: config.public.datadogClientToken || 'YOUR_CLIENT_TOKEN',
+      clientToken: config.public.datadogClientToken,
       site: 'us5.datadoghq.com',
-      service: 'meshtastic-web-flasher',
+      service: 'mipip-flasher',
       env: config.public.datadogEnv || 'production',
       // Specify a version number to identify the deployed version of your application in Datadog
       // version: '1.0.0',
