@@ -154,9 +154,7 @@ class MipipDeviceLinkImpl(
         val node = nodeRepository.ourNodeInfo.value?.takeIf { it.num == found.nodeNum } ?: return
         val nodeId = node.user.id
         val onRadio = found.toConfig()
-        if (nodeId !in prefs.responderConfigs.value && found.global.count > 0) {
-            prefs.updateResponderConfig(nodeId) { onRadio }
-        }
+        if (found.global.count > 0) prefs.adoptResponderConfig(nodeId, onRadio)
         mutex.withLock { stored[found.nodeNum] = messagesFor(onRadio) }
         _firmwareNodes.update { it + found.nodeNum }
         Logger.i { "Mipip: radio ${found.nodeNum} answers commands itself (${found.global.count} stored)" }

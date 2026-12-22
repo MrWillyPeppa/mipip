@@ -11,3 +11,7 @@
 *.mp3 binary
 *.wav binary
 *.ogg binary
+
+# Mipip: always LF, also on Windows, where spotless would otherwise ask for CRLF.
+*.kt text eol=lf
+*.kts text eol=lf

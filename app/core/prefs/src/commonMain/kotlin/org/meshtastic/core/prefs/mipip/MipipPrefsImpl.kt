@@ -70,6 +70,15 @@ class MipipPrefsImpl(private val dataStore: AppDataStore, dispatchers: Coroutine
         }
     }
 
+    override fun adoptResponderConfig(nodeId: String, config: ResponderConfig) {
+        scope.launch {
+            dataStore.edit { prefs ->
+                val stored = prefs.responders()
+                if (nodeId !in stored) prefs[KEY_RESPONDERS] = json.encodeToString(stored + (nodeId to config))
+            }
+        }
+    }
+
     /** Unreadable settings fall back to the defaults, which answer nothing. */
     private fun PrefsSnapshot.responders(): Map<String, ResponderConfig> {
         val raw = this[KEY_RESPONDERS] ?: return emptyMap()

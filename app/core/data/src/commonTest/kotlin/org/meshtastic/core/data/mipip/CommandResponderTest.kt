@@ -240,6 +240,16 @@ class CommandResponderTest {
         assertTrue(sender.sent.isEmpty())
     }
 
+    @Test
+    fun `an answer is dropped when the radio turns out to answer by itself`() = runTest {
+        val responder = responder(listening())
+        responder.onTextMessage(message("#status"), OUR_NUM)
+        testScheduler.runCurrent()
+        firmwareNodes.value = setOf(OUR_NUM)
+        advanceTimeByDelay()
+        assertTrue(sender.sent.isEmpty())
+    }
+
     private companion object {
         const val OUR_NUM = 1
         const val OUR_ID = "!00000001"
