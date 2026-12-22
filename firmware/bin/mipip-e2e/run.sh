@@ -9,6 +9,9 @@ docker image inspect "$IMAGE" >/dev/null 2>&1 || docker build -t "$IMAGE" -f "$R
 docker network create mipipnet >/dev/null 2>&1 || true
 for n in a b; do docker rm -f "mipip-$n" >/dev/null 2>&1 || true; docker volume rm "mipip-$n-data" >/dev/null 2>&1 || true; done
 
+# Also when a step fails: the nodes restart by themselves and would keep running.
+trap 'for n in a b; do docker rm -f "mipip-$n" >/dev/null 2>&1 || true; done' EXIT
+
 echo "Building meshtasticd..."
 docker run --rm --user root -e PLATFORMIO_SETTING_ENABLE_TELEMETRY=No -e PLATFORMIO_CORE_DIR=/pio \
   -v "$ROOT:/src:ro" -v mipip-pio:/pio -v mipip-fwbuild:/out "$IMAGE" bash -c \
@@ -23,6 +26,3 @@ done
 sleep 12
 docker run --rm --network mipipnet --user root -v "$ROOT/bin/mipip-e2e:/e2e:ro" "$IMAGE" \
   bash -c 'pip install -q meshtastic >/dev/null 2>&1 && python -u /e2e/mipip_e2e.py'
-status=$?
-for n in a b; do docker rm -f "mipip-$n" >/dev/null; done
-exit $status

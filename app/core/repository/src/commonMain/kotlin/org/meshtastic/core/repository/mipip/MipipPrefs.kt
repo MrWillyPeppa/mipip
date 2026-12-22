@@ -19,7 +19,7 @@ package org.meshtastic.core.repository.mipip
 import kotlinx.coroutines.flow.StateFlow
 import org.meshtastic.core.model.mipip.ResponderConfig
 
-/** Mipip's own settings. They stay in the app; none of them is written to the radio. */
+/** Mipip's own settings. Only [responderConfigs] leave the app, for a radio that runs the Mipip firmware. */
 interface MipipPrefs {
     /** Channels whose messages are sent as typed. Every other channel is stamped. */
     val stampDisabledChannels: StateFlow<Set<String>>
@@ -39,4 +39,10 @@ interface MipipPrefs {
     suspend fun responderConfig(nodeId: String): ResponderConfig
 
     fun updateResponderConfig(nodeId: String, transform: (ResponderConfig) -> ResponderConfig)
+
+    /**
+     * Stores [config] for [nodeId] unless it already has one. Decided against storage, because [responderConfigs] is
+     * empty until it has loaded and would let a radio's settings replace the user's.
+     */
+    fun adoptResponderConfig(nodeId: String, config: ResponderConfig)
 }

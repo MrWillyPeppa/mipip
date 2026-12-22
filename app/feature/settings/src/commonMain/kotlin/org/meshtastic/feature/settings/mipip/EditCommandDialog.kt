@@ -19,9 +19,17 @@ package org.meshtastic.feature.settings.mipip
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -30,7 +38,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import org.jetbrains.compose.resources.stringResource
 import org.meshtastic.core.model.mipip.DeviceProtocol
@@ -46,6 +56,7 @@ import org.meshtastic.core.resources.mipip_command_add
 import org.meshtastic.core.resources.mipip_command_edit
 import org.meshtastic.core.resources.mipip_destination
 import org.meshtastic.core.resources.mipip_destination_direct
+import org.meshtastic.core.resources.mipip_destination_missing
 import org.meshtastic.core.resources.mipip_destination_other
 import org.meshtastic.core.resources.mipip_destination_same
 import org.meshtastic.core.resources.mipip_template
@@ -56,10 +67,9 @@ import org.meshtastic.core.resources.mipip_trigger_error
 import org.meshtastic.core.resources.mipip_trigger_hint
 import org.meshtastic.core.resources.mipip_variables
 import org.meshtastic.core.resources.save
-import org.meshtastic.core.ui.component.DropDownPreference
 import org.meshtastic.core.ui.component.MeshtasticDialog
 
-/** Where an answer goes, as one menu choice. */
+/** Where an answer goes, as one choice. */
 private data class Destination(val kind: ReplyDestination, val channelId: String? = null)
 
 /**
@@ -82,7 +92,13 @@ internal fun EditCommandDialog(
     var template by remember { mutableStateOf(original?.template.orEmpty()) }
     var destination by remember {
         mutableStateOf(
-            Destination(original?.destination ?: ReplyDestination.SAME_CHANNEL, original?.destinationChannel),
+            Destination(
+                kind = original?.destination ?: ReplyDestination.SAME_CHANNEL,
+                channelId =
+                original?.destinationChannel?.takeIf {
+                    original.destination == ReplyDestination.OTHER_CHANNEL
+                },
+            ),
         )
     }
     // Errors wait for the first attempt to save, so an empty form does not open in red.
@@ -121,7 +137,12 @@ internal fun EditCommandDialog(
             }
         },
         text = {
-            Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            // The dialog does not scroll by itself, and the variable chips alone outgrow a phone screen with the
+            // keyboard open: without this the fields below them are cut off.
+            Column(
+                modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
                 val triggerError = showErrors && !triggerValid
                 OutlinedTextField(
                     value = triggerInput,
@@ -153,6 +174,7 @@ internal fun EditCommandDialog(
                     isError = templateError,
                     minLines = 2,
                 )
+                DestinationChoices(channels = channels, selected = destination, onSelect = { destination = it })
                 Text(stringResource(Res.string.mipip_variables), style = MaterialTheme.typography.labelLarge)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     ReplyVariable.entries.forEach { variable ->
@@ -165,23 +187,6 @@ internal fun EditCommandDialog(
                         )
                     }
                 }
-                val fixedDestinations =
-                    listOf(
-                        Destination(ReplyDestination.SAME_CHANNEL) to stringResource(Res.string.mipip_destination_same),
-                        Destination(ReplyDestination.DIRECT_MESSAGE) to
-                            stringResource(Res.string.mipip_destination_direct),
-                    )
-                val channelDestinations = channels.map {
-                    Destination(ReplyDestination.OTHER_CHANNEL, it.id) to
-                        stringResource(Res.string.mipip_destination_other, it.name)
-                }
-                DropDownPreference(
-                    title = stringResource(Res.string.mipip_destination),
-                    enabled = true,
-                    items = fixedDestinations + channelDestinations,
-                    selectedItem = destination,
-                    onItemSelected = { destination = it },
-                )
                 if (onDelete != null) {
                     TextButton(onClick = onDelete) {
                         Text(stringResource(Res.string.delete), color = MaterialTheme.colorScheme.error)
@@ -190,4 +195,46 @@ internal fun EditCommandDialog(
             }
         },
     )
+}
+
+/**
+ * Where the answer goes, as one choice per line. A dropdown here opened its menu in a separate popup window, which lost
+ * its place inside the dialog whenever the dialog moved, as it does when the keyboard closes.
+ */
+@Composable
+private fun DestinationChoices(channels: List<MipipChannel>, selected: Destination, onSelect: (Destination) -> Unit) {
+    val choices =
+        buildList<Pair<Destination, String>> {
+            add(Destination(ReplyDestination.SAME_CHANNEL) to stringResource(Res.string.mipip_destination_same))
+            add(Destination(ReplyDestination.DIRECT_MESSAGE) to stringResource(Res.string.mipip_destination_direct))
+            channels.forEach {
+                add(
+                    Destination(ReplyDestination.OTHER_CHANNEL, it.id) to
+                        stringResource(Res.string.mipip_destination_other, it.name),
+                )
+            }
+            // A channel removed from the radio stays listed while chosen, so the choice is not left blank.
+            if (none { it.first == selected }) {
+                add(selected to stringResource(Res.string.mipip_destination_missing))
+            }
+        }
+    Column(modifier = Modifier.fillMaxWidth().selectableGroup()) {
+        Text(stringResource(Res.string.mipip_destination), style = MaterialTheme.typography.labelLarge)
+        choices.forEach { (destination, label) ->
+            Row(
+                modifier =
+                Modifier.fillMaxWidth()
+                    .heightIn(min = 48.dp)
+                    .selectable(
+                        selected = destination == selected,
+                        onClick = { onSelect(destination) },
+                        role = Role.RadioButton,
+                    ),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                RadioButton(selected = destination == selected, onClick = null)
+                Text(label, modifier = Modifier.padding(start = 8.dp), style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
 }

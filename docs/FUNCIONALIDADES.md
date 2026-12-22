@@ -29,7 +29,7 @@ ABCD: llego en 10 minutos -33.44890,-70.66930
 | De dónde sale la posición | De la radio; si no tiene GPS, del teléfono |
 | Sin ninguna posición | Se envía solo con el nombre, y la app lo avisa |
 | Control | Interruptor **Agregar nombre y ubicación** en cada canal. Viene activado |
-| Dónde se guarda | Por radio y por canal (nombre y clave del canal), no por su posición en la lista |
+| Dónde se guarda | En la app, por nombre de canal. No depende de la radio, de la clave ni de la posición en la lista: dos canales con el mismo nombre comparten el interruptor |
 | Mensajes directos y reacciones | Sin cambios |
 | Reintentos | No se duplica el agregado |
 
@@ -113,6 +113,7 @@ Con el firmware Mipip, los comandos quedan guardados en la radio (`/prefs/mipip.
 | Canales por nombre (protocolo v2) | La radio guarda los canales por su nombre. Reordenarlos no desvía las respuestas |
 | Seguridad | Solo el teléfono conectado a esa radio puede cambiar la configuración: un intento de cambiarla desde otra radio se descarta |
 | Límites | 8 comandos, 8 canales, 15 bytes por comando, 11 bytes por nombre de canal y 173 por respuesta. Tampoco responde si el canal está saturado |
+| Nombre y ubicación | La radio envía la respuesta tal como está escrita, sin agregar nombre ni coordenadas. Para incluirlos, usa `{nombre}` y `{ubicacion}` |
 | Sin teléfono | La radio no tiene temperatura, humedad ni presión: aparecen como `N/D` |
 | Placas STM32 | Sin el módulo, por falta de memoria |
 
@@ -154,6 +155,7 @@ Al usar identificadores propios, Mipip puede instalarse junto a la app oficial d
 - Nombre, ícono y colores de Mipip.
 - Descarga el firmware oficial desde el espejo abierto `meshtastic.github.io`, porque el servidor oficial solo acepta descargas desde el flasher de Meshtastic. Muestra solo las versiones que existen en el espejo.
 - Sección **Mipip Alpha** en la lista de firmware, con las compilaciones Mipip que el flasher sirve desde `public/mipip-firmware/` (ver [DESARROLLO.md](DESARROLLO.md#publicar-firmware-en-el-flasher)).
+- No envía estadísticas de uso: Datadog solo se activa si se compila con una cuenta propia (`DATADOG_APPLICATION_ID` y `DATADOG_CLIENT_TOKEN`).
 - Requiere Chrome, Edge u Opera, y HTTPS (o `localhost`).
 - **Todavía no está publicado en internet.** Se ejecuta en el computador.
 

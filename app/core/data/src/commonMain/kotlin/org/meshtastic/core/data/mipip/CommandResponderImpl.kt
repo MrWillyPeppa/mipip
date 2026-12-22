@@ -113,6 +113,8 @@ class CommandResponderImpl(
         delay(if (command.arguments.isEmpty()) Random.nextLong(OPEN_DELAY_MS) else Random.nextLong(NAMED_DELAY_MS))
         // Another radio may have connected meanwhile, with other channels in the same slots.
         if (nodeRepository.ourNodeInfo.value?.num != myNodeNum) return
+        // On connecting, stored commands can arrive before the radio says that it answers them itself.
+        if (deviceLink.handlesCommands(myNodeNum)) return
         val replyId = packet.id.takeIf { it != 0 && configured.destination == ReplyDestination.SAME_CHANNEL }
         sendMessage.value.invoke(reply, contactKey, replyId)
     }

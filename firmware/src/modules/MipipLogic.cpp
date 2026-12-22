@@ -76,16 +76,17 @@ Applied apply(Config &config, const uint8_t *in, size_t size)
     case SET_GLOBAL: {
         if (size < HEADER + 5 || in[8] > MAX_LISTEN)
             return Applied::MALFORMED;
-        Config next = config;
-        next.enabled = in[4] ? 1 : 0;
-        next.answerMqtt = in[5] ? 1 : 0;
-        next.cooldownSeconds = in[6] | (in[7] << 8);
-        next.listenCount = in[8];
+        // Only the names are read aside: a whole Config is 1.7 KB, too much for the 4 KB stack of an nRF52.
+        char listen[MAX_LISTEN][MAX_CHANNEL_NAME] = {};
         pos = HEADER + 5;
-        for (uint8_t i = 0; i < next.listenCount; i++)
-            if (!readText(in, size, pos, next.listen[i], MAX_CHANNEL_NAME))
+        for (uint8_t i = 0; i < in[8]; i++)
+            if (!readText(in, size, pos, listen[i], MAX_CHANNEL_NAME))
                 return Applied::MALFORMED;
-        config = next;
+        config.enabled = in[4] ? 1 : 0;
+        config.answerMqtt = in[5] ? 1 : 0;
+        config.cooldownSeconds = in[6] | (in[7] << 8);
+        config.listenCount = in[8];
+        memcpy(config.listen, listen, sizeof(listen));
         return Applied::CHANGED;
     }
     case SET_COMMAND: {
@@ -229,11 +230,18 @@ bool listensOn(const Config &config, const char *channelName)
 void cutUtf8(char *text, size_t maxBytes)
 {
     size_t len = strlen(text);
-    if (len <= maxBytes)
-        return;
-    len = maxBytes;
-    while (len && ((unsigned char)text[len] & 0xC0) == 0x80)
-        len--;
+    if (len > maxBytes)
+        len = maxBytes;
+    // The last character may be cut here, or already have been by the buffer it was written to.
+    size_t start = len;
+    while (start && ((unsigned char)text[start - 1] & 0xC0) == 0x80)
+        start--;
+    if (start) {
+        unsigned char lead = text[start - 1];
+        size_t needed = lead >= 0xF0 ? 4 : lead >= 0xE0 ? 3 : lead >= 0xC0 ? 2 : 1;
+        if (len - (start - 1) < needed)
+            len = start - 1;
+    }
     text[len] = '\0';
 }
 

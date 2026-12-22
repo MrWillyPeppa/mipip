@@ -112,7 +112,7 @@ export function validateEspFlashWriteBounds(
 }
 
 /**
- * Fetch release notes from release.meshtastic.org
+ * Fetch the release notes published next to the files of [version]
  */
 async function fetchReleaseNotes(version: string): Promise<string> {
   try {
@@ -344,7 +344,7 @@ export const useFirmwareStore = defineStore('firmware', {
 
       firmwareApi.get<FirmwareReleases>()
         .then(async (response: FirmwareReleases) => {
-          // Fetch release notes for each firmware version from release.meshtastic.org
+          // Fetch release notes for each firmware version
           const fetchReleaseNotesForList = async (releases: FirmwareResource[]) => {
             for (const release of releases) {
               // Only fetch if we don't already have release notes from the API
@@ -362,9 +362,8 @@ export const useFirmwareStore = defineStore('firmware', {
           this.stable = await available(response.releases.stable)
           this.alpha = await available(response.releases.alpha.filter(f => !f.title.includes('Preview')))
           this.previews = [
-            ...response.releases.alpha
-              .filter(f => f.title.includes('Preview') && !f.title.includes('2.6.0')) // Exclude 2.6.0 preview
-              .slice(0, 4),
+            ...await available(response.releases.alpha
+              .filter(f => f.title.includes('Preview') && !f.title.includes('2.6.0'))), // Exclude 2.6.0 preview
             ...previews,
           ]
           this.pullRequests = response.pullRequests.slice(0, 4)

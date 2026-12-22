@@ -497,6 +497,7 @@ fun MessageScreen(
                                 handleQuickChatAction(
                                     action = action,
                                     messageInputState = messageInputState,
+                                    maxBytes = messageByteLimit(stamped = stampStatus != null),
                                     onSendMessage = { text -> onEvent(MessageScreenEvent.SendMessage(text)) },
                                 )
                             },
@@ -584,16 +585,19 @@ fun MessageScreen(
  *
  * @param action The [QuickChatAction] to handle.
  * @param messageInputState The [TextFieldState] of the message input field.
+ * @param maxBytes What fits in the message input.
  * @param onSendMessage Lambda to call when a message needs to be sent.
  */
 private fun handleQuickChatAction(
     action: QuickChatAction,
     messageInputState: TextFieldState,
+    maxBytes: Int,
     onSendMessage: (String) -> Unit,
 ) {
     org.meshtastic.feature.messaging.component.handleQuickChatAction(
         action = action,
         currentText = messageInputState.text.toString(),
+        maxBytes = maxBytes,
         onUpdateText = { newText -> messageInputState.setTextAndPlaceCursorAtEnd(newText) },
         onSendMessage = onSendMessage,
     )

@@ -38,4 +38,8 @@ class FakeMipipPrefs : MipipPrefs {
     override fun updateResponderConfig(nodeId: String, transform: (ResponderConfig) -> ResponderConfig) {
         responderConfigs.update { it + (nodeId to transform(it[nodeId] ?: ResponderConfig())) }
     }
+
+    override fun adoptResponderConfig(nodeId: String, config: ResponderConfig) {
+        responderConfigs.update { if (nodeId in it) it else it + (nodeId to config) }
+    }
 }

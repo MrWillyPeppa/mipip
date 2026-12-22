@@ -69,6 +69,8 @@ export default defineNuxtConfig({
       datadogApplicationId: process.env.DATADOG_APPLICATION_ID || '',
       datadogClientToken: process.env.DATADOG_CLIENT_TOKEN || '',
       datadogEnv: process.env.NODE_ENV || 'production',
+      // Vercel sets VERCEL=1 in its own builds
+      vercelAnalytics: !!process.env.VERCEL,
       cookieyesClientId: process.env.COOKIEYES_CLIENT_ID || '',
       // Alphanaut feedback tool (2.8 bug reporter). Empty URL = feature disabled.
       feedbackWebhookUrl: process.env.FEEDBACK_WEBHOOK_URL || '',

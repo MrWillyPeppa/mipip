@@ -1,0 +1,9 @@
+# pnpm 9, which the CI uses, rejects this file without a package list.
+packages:
+  - .
+
+# Dependencies allowed to run their install scripts (pnpm 10 and later).
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  unrs-resolver: true

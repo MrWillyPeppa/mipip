@@ -40,8 +40,23 @@ Cambios ya en `main` que saldrán en la próxima versión.
 ### App
 - La app de escritorio busca actualizaciones en los Releases del nuevo repositorio, y **Acerca de** enlaza a él.
 - El `versionCode` sigue subiendo después del cambio de repositorio, así que Android acepta las actualizaciones sobre la 1.0.0.
+- **Arreglado:** al crear o editar un comando, el selector de destino de la respuesta quedaba cortado en el teléfono y su menú se descolocaba o no respondía. Ahora el destino se elige entre opciones visibles bajo la respuesta, el diálogo se puede desplazar y un canal que ya no está en la radio se muestra como tal en vez de quedar en blanco.
+- **Arreglado:** al conectar una radio con firmware Mipip, un mismo comando podía recibir dos respuestas, una de la app y otra de la radio.
+- **Arreglado:** si la radio respondía antes de que la app terminara de cargar sus ajustes, los comandos guardados en la app podían reemplazarse por los de la radio.
+- **Arreglado:** el chat rápido podía completar el mensaje hasta 200 bytes en canales donde el límite es 173.
 
 > La 1.0.0 de escritorio ya instalada sigue buscando actualizaciones en el repositorio antiguo, que ya no existe. No avisará de la próxima versión: hay que instalarla a mano una vez.
+
+### Firmware
+- **Arreglado:** leer o recibir la configuración ocupaba 1,7 KB de los 4 KB de pila de las placas nRF52 (como la RAK4631), con riesgo de reinicio.
+- **Arreglado:** una respuesta muy larga podía terminar en un carácter cortado, por ejemplo un emoji o una letra con tilde.
+- **Arreglado:** en nRF52, la radio confirmaba que había guardado los comandos aunque no quedara espacio.
+
+### Flasher
+- Ya no intenta enviar estadísticas ni grabaciones de la sesión a Datadog, algo heredado del flasher de Meshtastic.
+- Las versiones preliminares solo se muestran si se pueden descargar.
+- Traducción al español completa, salvo el formulario de errores de Meshtastic, que está desactivado.
+- **Arreglado:** faltaba el fondo de la barra del monitor serial.
 
 ---
 

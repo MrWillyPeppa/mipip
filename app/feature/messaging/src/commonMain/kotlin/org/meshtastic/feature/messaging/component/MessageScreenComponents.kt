@@ -647,12 +647,14 @@ fun QuickChatRow(
  *
  * @param action The [QuickChatAction] to handle.
  * @param currentText The current text in the message input.
+ * @param maxBytes What fits in the message input, which is less on a channel that stamps its messages.
  * @param onUpdateText Lambda to call when the text needs to be updated (for Append mode).
  * @param onSendMessage Lambda to call when a message needs to be sent (for Instant mode).
  */
 fun handleQuickChatAction(
     action: QuickChatAction,
     currentText: String,
+    maxBytes: Int = MESSAGE_CHARACTER_LIMIT_BYTES,
     onUpdateText: (String) -> Unit,
     onSendMessage: (String) -> Unit,
 ) {
@@ -666,7 +668,7 @@ fun handleQuickChatAction(
                     }
                     append(action.message)
                 }
-                    .limitBytes(MESSAGE_CHARACTER_LIMIT_BYTES)
+                    .limitBytes(maxBytes)
                 onUpdateText(newText)
             }
         }

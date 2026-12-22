@@ -6,7 +6,7 @@
     <!-- Top toolbar -->
     <div class="relative overflow-hidden rounded-xl serial-toolbar">
       <div class="absolute inset-0 serial-toolbar-inner backdrop-blur-md" />
-      <div class="absolute inset-0 opacity-50 bg-[radial-gradient(circle_at_20%_50%,rgb(var(--accent-ch) / 0.1),transparent_50%)]" />
+      <div class="absolute inset-0 opacity-50 bg-[radial-gradient(circle_at_20%_50%,rgb(var(--accent-ch)_/_0.1),transparent_50%)]" />
       <div class="relative flex items-center justify-between gap-6 px-4 py-3">
         <!-- Connection Status -->
         <div class="flex items-center gap-3 min-w-0">
