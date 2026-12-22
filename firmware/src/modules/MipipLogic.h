@@ -76,7 +76,7 @@ int findCommand(const Config &config, const char *trigger);
 
 bool listensOn(const Config &config, const char *channelName);
 
-/** Cuts [text] to [maxBytes] of UTF-8 without splitting a character. */
+/** Cuts [text] to [maxBytes] of UTF-8, dropping a last character that is not whole. */
 void cutUtf8(char *text, size_t maxBytes);
 
 } // namespace mipip

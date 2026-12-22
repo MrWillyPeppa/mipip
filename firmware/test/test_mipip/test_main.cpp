@@ -172,6 +172,12 @@ void test_cut_utf8_never_splits_a_character(void)
     char fits[] = "hola";
     cutUtf8(fits, 4);
     TEST_ASSERT_EQUAL_STRING("hola", fits);
+    char whole[] = "a\xC3\xB1";
+    cutUtf8(whole, 3);
+    TEST_ASSERT_EQUAL_STRING("a\xC3\xB1", whole);
+    char alreadyCut[] = "ab\xF0\x9F\x98"; // an emoji that lost its last byte to a full buffer
+    cutUtf8(alreadyCut, 173);
+    TEST_ASSERT_EQUAL_STRING("ab", alreadyCut);
 }
 
 void setup()

@@ -359,15 +359,16 @@ void MipipModule::load()
     if (!f)
         return;
     uint32_t magic = 0, sum = 0;
-    Config stored;
+    // Read in place: a second Config is 1.7 KB, too much for the 4 KB stack of an nRF52.
     bool ok = f.read((uint8_t *)&magic, sizeof(magic)) == sizeof(magic) && magic == FILE_MAGIC &&
-              f.read((uint8_t *)&stored, sizeof(stored)) == sizeof(stored) &&
-              f.read((uint8_t *)&sum, sizeof(sum)) == sizeof(sum) && sum == checksum((uint8_t *)&stored, sizeof(stored));
+              f.read((uint8_t *)&settings, sizeof(settings)) == sizeof(settings) &&
+              f.read((uint8_t *)&sum, sizeof(sum)) == sizeof(sum) &&
+              sum == checksum((uint8_t *)&settings, sizeof(settings));
     f.close();
-    if (ok && stored.count <= MAX_COMMANDS && stored.listenCount <= MAX_LISTEN) {
-        settings = stored;
+    if (ok && settings.count <= MAX_COMMANDS && settings.listenCount <= MAX_LISTEN) {
         LOG_INFO("Mipip: loaded %u commands", (unsigned)settings.count);
     } else {
+        resetConfig(settings);
         LOG_WARN("Mipip: %s unreadable, answers stay off", FILE_NAME);
     }
 #endif
@@ -379,10 +380,11 @@ bool MipipModule::save()
     FSCom.mkdir("/prefs");
     SafeFile f(FILE_NAME, true);
     uint32_t magic = FILE_MAGIC, sum = checksum((uint8_t *)&settings, sizeof(settings));
-    f.write((uint8_t *)&magic, sizeof(magic));
-    f.write((uint8_t *)&settings, sizeof(settings));
-    f.write((uint8_t *)&sum, sizeof(sum));
-    bool ok = f.close();
+    // On nRF52, close() reports success even when the flash filled up, so the writes are checked too.
+    bool written = f.write((uint8_t *)&magic, sizeof(magic)) == sizeof(magic) &&
+                   f.write((uint8_t *)&settings, sizeof(settings)) == sizeof(settings) &&
+                   f.write((uint8_t *)&sum, sizeof(sum)) == sizeof(sum);
+    bool ok = f.close() && written;
     LOG_INFO("Mipip: %s %s", FILE_NAME, ok ? "saved" : "NOT saved");
     return ok;
 #else
